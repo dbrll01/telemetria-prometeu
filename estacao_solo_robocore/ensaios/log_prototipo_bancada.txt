@@ -1,0 +1,1200 @@
+=== Telemetria Prometeu - prototipo de bancada (STM32F411) ===
+build Nov 26 2026 00:34:35 | reset: software | HSE 25 MHz: ok
+boot: BMP280 ok | ICM-20948 FALHOU | AK09916 FALHOU | SX1276 ok (RegVersion 0x12)
+LoRa: 915.200 MHz SF7 BW125 CR4/5 +17 dBm | quadro 57 B | aquisicao 25 Hz
+I2C: 0x76(BMP280)
+comandos: scan | pinos (diagnostico I2C) | boot (entra no bootloader HID) | reset
+t=2624.935s seq=65612 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.74 hPa T=25.50 C h=4.31 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 90 ms
+  radio: ok tx=24287 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2626 bmp_falhas=0
+t=2625.935s seq=65637 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.74 hPa T=25.51 C h=4.25 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 89 ms
+  radio: ok tx=24296 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2626 bmp_falhas=0
+t=2626.935s seq=65662 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.76 hPa T=25.51 C h=4.11 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 89 ms
+  radio: ok tx=24305 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2628 bmp_falhas=0
+t=2627.935s seq=65687 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.51 C h=4.16 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 87 ms
+  radio: ok tx=24315 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2628 bmp_falhas=0
+t=2628.935s seq=65712 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.77 hPa T=25.52 C h=4.02 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 88 ms
+  radio: ok tx=24324 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2630 bmp_falhas=0
+t=2629.935s seq=65737 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.53 C h=3.74 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 88 ms
+  radio: ok tx=24333 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2630 bmp_falhas=0
+t=2630.935s seq=65762 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.77 hPa T=25.53 C h=4.02 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 88 ms
+  radio: ok tx=24342 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2632 bmp_falhas=0
+t=2631.935s seq=65787 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.74 hPa T=25.53 C h=4.26 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 88 ms
+  radio: ok tx=24352 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2632 bmp_falhas=0
+t=2632.935s seq=65812 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.53 C h=4.20 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 88 ms
+  radio: ok tx=24361 tempo_no_ar=109 ms reinicios=0 | i2c_erros=0 nacks=2634 bmp_falhas=0
+t=2633.935s seq=65837 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.54 C h=4.14 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 90 ms
+  radio: ok tx=24370 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2634 bmp_falhas=0
+t=2634.935s seq=65862 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.76 hPa T=25.54 C h=4.10 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 89 ms
+  radio: ok tx=24379 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2636 bmp_falhas=0
+t=2635.935s seq=65887 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.73 hPa T=25.54 C h=4.34 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 88 ms
+  radio: ok tx=24389 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2636 bmp_falhas=0
+t=2636.935s seq=65912 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.54 C h=4.20 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 88 ms
+  radio: ok tx=24398 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2638 bmp_falhas=0
+t=2637.935s seq=65937 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.76 hPa T=25.54 C h=4.13 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 88 ms
+  radio: ok tx=24407 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2638 bmp_falhas=0
+t=2638.935s seq=65962 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.55 C h=4.18 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 88 ms
+  radio: ok tx=24417 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2640 bmp_falhas=0
+t=2639.935s seq=65987 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.55 C h=4.22 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 87 ms
+  radio: ok tx=24426 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2640 bmp_falhas=0
+t=2640.935s seq=66012 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.54 C h=4.20 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 86 ms
+  radio: ok tx=24435 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2642 bmp_falhas=0
+t=2641.935s seq=66037 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.77 hPa T=25.55 C h=4.01 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 85 ms
+  radio: ok tx=24444 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2642 bmp_falhas=0
+t=2642.935s seq=66062 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.57 C h=3.88 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 87 ms
+  radio: ok tx=24454 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2644 bmp_falhas=0
+t=2643.935s seq=66087 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.57 C h=3.91 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 86 ms
+  radio: ok tx=24463 tempo_no_ar=109 ms reinicios=0 | i2c_erros=0 nacks=2644 bmp_falhas=0
+t=2644.935s seq=66112 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.79 hPa T=25.56 C h=3.83 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 85 ms
+  radio: ok tx=24472 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2646 bmp_falhas=0
+t=2645.935s seq=66137 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.60 C h=3.89 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 87 ms
+  radio: ok tx=24481 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2646 bmp_falhas=0
+t=2646.935s seq=66162 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.79 hPa T=25.61 C h=3.85 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 84 ms
+  radio: ok tx=24491 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2648 bmp_falhas=0
+t=2647.935s seq=66187 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.63 C h=3.77 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 84 ms
+  radio: ok tx=24500 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2648 bmp_falhas=0
+t=2648.935s seq=66212 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.81 hPa T=25.64 C h=3.66 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 87 ms
+  radio: ok tx=24509 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2650 bmp_falhas=0
+t=2649.935s seq=66237 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.64 C h=3.74 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 88 ms
+  radio: ok tx=24518 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2650 bmp_falhas=0
+t=2650.935s seq=66262 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.64 C h=3.69 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 85 ms
+  radio: ok tx=24528 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2652 bmp_falhas=0
+t=2651.935s seq=66287 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.77 hPa T=25.64 C h=4.02 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 85 ms
+  radio: ok tx=24537 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2652 bmp_falhas=0
+t=2652.935s seq=66312 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.79 hPa T=25.65 C h=3.82 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 84 ms
+  radio: ok tx=24546 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2654 bmp_falhas=0
+t=2653.935s seq=66337 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.77 hPa T=25.65 C h=3.99 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 86 ms
+  radio: ok tx=24555 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2654 bmp_falhas=0
+t=2654.935s seq=66362 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.65 C h=3.87 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 83 ms
+  radio: ok tx=24565 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2656 bmp_falhas=0
+t=2655.935s seq=66387 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.79 hPa T=25.65 C h=3.81 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 85 ms
+  radio: ok tx=24574 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2656 bmp_falhas=0
+t=2656.935s seq=66412 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.81 hPa T=25.65 C h=3.64 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 84 ms
+  radio: ok tx=24583 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2658 bmp_falhas=0
+t=2657.935s seq=66437 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.65 C h=3.70 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 82 ms
+  radio: ok tx=24592 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2658 bmp_falhas=0
+t=2658.935s seq=66462 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.64 C h=3.94 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 84 ms
+  radio: ok tx=24602 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2660 bmp_falhas=0
+t=2659.935s seq=66487 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.65 C h=3.75 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 83 ms
+  radio: ok tx=24611 tempo_no_ar=109 ms reinicios=0 | i2c_erros=0 nacks=2660 bmp_falhas=0
+t=2660.935s seq=66512 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.79 hPa T=25.63 C h=3.86 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 80 ms
+  radio: ok tx=24620 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2662 bmp_falhas=0
+t=2661.935s seq=66537 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.63 C h=3.92 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 81 ms
+  radio: ok tx=24629 tempo_no_ar=109 ms reinicios=0 | i2c_erros=0 nacks=2662 bmp_falhas=0
+t=2662.935s seq=66562 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.61 C h=4.18 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 82 ms
+  radio: ok tx=24639 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2664 bmp_falhas=0
+t=2663.935s seq=66587 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.76 hPa T=25.61 C h=4.08 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 82 ms
+  radio: ok tx=24648 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2664 bmp_falhas=0
+t=2664.935s seq=66612 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.76 hPa T=25.61 C h=4.07 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 83 ms
+  radio: ok tx=24657 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2666 bmp_falhas=0
+t=2665.935s seq=66637 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.63 C h=3.95 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 82 ms
+  radio: ok tx=24666 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2666 bmp_falhas=0
+t=2666.935s seq=66662 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.79 hPa T=25.65 C h=3.84 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 81 ms
+  radio: ok tx=24676 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2668 bmp_falhas=0
+t=2667.935s seq=66687 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.77 hPa T=25.64 C h=4.00 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 80 ms
+  radio: ok tx=24685 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2668 bmp_falhas=0
+t=2668.935s seq=66712 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.66 C h=3.93 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 79 ms
+  radio: ok tx=24694 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2670 bmp_falhas=0
+t=2669.935s seq=66737 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.77 hPa T=25.66 C h=4.01 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 81 ms
+  radio: ok tx=24703 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2670 bmp_falhas=0
+t=2670.935s seq=66762 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.66 C h=3.87 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 77 ms
+  radio: ok tx=24713 tempo_no_ar=109 ms reinicios=0 | i2c_erros=0 nacks=2672 bmp_falhas=0
+t=2671.935s seq=66787 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.77 hPa T=25.66 C h=4.00 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 77 ms
+  radio: ok tx=24722 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2672 bmp_falhas=0
+t=2672.935s seq=66812 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.65 C h=4.14 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 80 ms
+  radio: ok tx=24731 tempo_no_ar=109 ms reinicios=0 | i2c_erros=0 nacks=2674 bmp_falhas=0
+t=2673.935s seq=66837 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.76 hPa T=25.64 C h=4.07 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 80 ms
+  radio: ok tx=24740 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2674 bmp_falhas=0
+t=2674.935s seq=66862 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.76 hPa T=25.64 C h=4.12 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 80 ms
+  radio: ok tx=24750 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2676 bmp_falhas=0
+t=2675.935s seq=66887 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.64 C h=4.14 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 77 ms
+  radio: ok tx=24759 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2676 bmp_falhas=0
+t=2676.935s seq=66912 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.64 C h=4.17 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 80 ms
+  radio: ok tx=24768 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2678 bmp_falhas=0
+t=2677.935s seq=66937 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.77 hPa T=25.62 C h=4.00 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 79 ms
+  radio: ok tx=24777 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2678 bmp_falhas=0
+t=2678.935s seq=66962 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.74 hPa T=25.63 C h=4.23 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 80 ms
+  radio: ok tx=24787 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2680 bmp_falhas=0
+t=2679.935s seq=66987 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.66 C h=4.15 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 80 ms
+  radio: ok tx=24796 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2680 bmp_falhas=0
+t=2680.935s seq=67012 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.77 hPa T=25.67 C h=3.96 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 78 ms
+  radio: ok tx=24805 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2682 bmp_falhas=0
+t=2681.935s seq=67037 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.76 hPa T=25.67 C h=4.08 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 78 ms
+  radio: ok tx=24814 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2682 bmp_falhas=0
+t=2682.935s seq=67062 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.69 C h=4.15 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 79 ms
+  radio: ok tx=24824 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2684 bmp_falhas=0
+t=2683.935s seq=67087 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.76 hPa T=25.69 C h=4.09 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 78 ms
+  radio: ok tx=24833 tempo_no_ar=109 ms reinicios=0 | i2c_erros=0 nacks=2684 bmp_falhas=0
+t=2684.935s seq=67112 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.70 C h=4.13 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 76 ms
+  radio: ok tx=24842 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2686 bmp_falhas=0
+t=2685.935s seq=67137 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.71 C h=3.93 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 76 ms
+  radio: ok tx=24851 tempo_no_ar=109 ms reinicios=0 | i2c_erros=0 nacks=2686 bmp_falhas=0
+t=2686.935s seq=67162 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.70 C h=3.94 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 78 ms
+  radio: ok tx=24861 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2688 bmp_falhas=0
+t=2687.935s seq=67187 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.70 C h=4.15 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 77 ms
+  radio: ok tx=24870 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2688 bmp_falhas=0
+t=2688.935s seq=67212 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.76 hPa T=25.70 C h=4.07 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 75 ms
+  radio: ok tx=24879 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2690 bmp_falhas=0
+t=2689.935s seq=67237 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.70 C h=3.89 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 77 ms
+  radio: ok tx=24888 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2690 bmp_falhas=0
+t=2690.935s seq=67262 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.71 C h=3.93 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 78 ms
+  radio: ok tx=24898 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2692 bmp_falhas=0
+t=2691.935s seq=67287 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.76 hPa T=25.72 C h=4.13 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 79 ms
+  radio: ok tx=24907 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2692 bmp_falhas=0
+t=2692.935s seq=67312 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.70 C h=4.16 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 78 ms
+  radio: ok tx=24916 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2694 bmp_falhas=0
+t=2693.935s seq=67337 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.76 hPa T=25.69 C h=4.13 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 79 ms
+  radio: ok tx=24925 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2694 bmp_falhas=0
+t=2694.935s seq=67362 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.76 hPa T=25.68 C h=4.10 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 79 ms
+  radio: ok tx=24935 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2696 bmp_falhas=0
+t=2695.935s seq=67387 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.76 hPa T=25.68 C h=4.05 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 78 ms
+  radio: ok tx=24944 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2696 bmp_falhas=0
+t=2696.935s seq=67412 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.74 hPa T=25.67 C h=4.24 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 78 ms
+  radio: ok tx=24953 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2698 bmp_falhas=0
+t=2697.935s seq=67437 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.74 hPa T=25.67 C h=4.27 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 78 ms
+  radio: ok tx=24963 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2698 bmp_falhas=0
+t=2698.935s seq=67462 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.77 hPa T=25.69 C h=3.99 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 74 ms
+  radio: ok tx=24972 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2700 bmp_falhas=0
+t=2699.935s seq=67487 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.79 hPa T=25.71 C h=3.80 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 76 ms
+  radio: ok tx=24981 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2700 bmp_falhas=0
+t=2700.935s seq=67512 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.81 hPa T=25.72 C h=3.64 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 76 ms
+  radio: ok tx=24990 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2702 bmp_falhas=0
+t=2701.935s seq=67537 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.72 C h=3.70 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 75 ms
+  radio: ok tx=25000 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2702 bmp_falhas=0
+t=2702.935s seq=67562 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.83 hPa T=25.71 C h=3.46 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 75 ms
+  radio: ok tx=25009 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2704 bmp_falhas=0
+t=2703.935s seq=67587 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.81 hPa T=25.71 C h=3.65 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 75 ms
+  radio: ok tx=25018 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2704 bmp_falhas=0
+t=2704.935s seq=67612 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.79 hPa T=25.71 C h=3.81 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 73 ms
+  radio: ok tx=25027 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2706 bmp_falhas=0
+t=2705.935s seq=67637 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.71 C h=3.76 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 73 ms
+  radio: ok tx=25037 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2706 bmp_falhas=0
+t=2706.935s seq=67662 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.70 C h=3.75 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 75 ms
+  radio: ok tx=25046 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2708 bmp_falhas=0
+t=2707.935s seq=67687 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.81 hPa T=25.70 C h=3.62 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 76 ms
+  radio: ok tx=25055 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2708 bmp_falhas=0
+t=2708.935s seq=67712 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.81 hPa T=25.70 C h=3.64 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 74 ms
+  radio: ok tx=25064 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2710 bmp_falhas=0
+t=2709.935s seq=67737 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.81 hPa T=25.71 C h=3.63 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 75 ms
+  radio: ok tx=25074 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2710 bmp_falhas=0
+t=2710.935s seq=67762 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.71 C h=3.74 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 76 ms
+  radio: ok tx=25083 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2712 bmp_falhas=0
+t=2711.935s seq=67787 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.79 hPa T=25.71 C h=3.81 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 76 ms
+  radio: ok tx=25092 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2712 bmp_falhas=0
+t=2712.935s seq=67812 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.70 C h=3.70 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 73 ms
+  radio: ok tx=25101 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2714 bmp_falhas=0
+t=2713.935s seq=67837 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.70 C h=3.88 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 75 ms
+  radio: ok tx=25111 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2714 bmp_falhas=0
+t=2714.935s seq=67862 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.70 C h=3.74 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 73 ms
+  radio: ok tx=25120 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2716 bmp_falhas=0
+t=2715.935s seq=67887 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.81 hPa T=25.69 C h=3.66 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 78 ms
+  radio: ok tx=25129 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2716 bmp_falhas=0
+t=2716.935s seq=67912 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.81 hPa T=25.69 C h=3.63 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 77 ms
+  radio: ok tx=25138 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2718 bmp_falhas=0
+t=2717.935s seq=67937 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.81 hPa T=25.68 C h=3.60 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 73 ms
+  radio: ok tx=25148 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2718 bmp_falhas=0
+t=2718.935s seq=67962 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.84 hPa T=25.68 C h=3.41 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 70 ms
+  radio: ok tx=25157 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2720 bmp_falhas=0
+t=2719.935s seq=67987 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.68 C h=3.75 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 74 ms
+  radio: ok tx=25166 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2720 bmp_falhas=0
+t=2720.935s seq=68012 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.81 hPa T=25.67 C h=3.63 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 74 ms
+  radio: ok tx=25175 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2722 bmp_falhas=0
+t=2721.935s seq=68037 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.81 hPa T=25.66 C h=3.61 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 73 ms
+  radio: ok tx=25185 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2722 bmp_falhas=0
+t=2722.935s seq=68062 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.66 C h=3.75 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 73 ms
+  radio: ok tx=25194 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2724 bmp_falhas=0
+t=2723.935s seq=68087 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.79 hPa T=25.65 C h=3.78 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 73 ms
+  radio: ok tx=25203 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2724 bmp_falhas=0
+t=2724.935s seq=68112 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.79 hPa T=25.65 C h=3.85 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 78 ms
+  radio: ok tx=25212 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2726 bmp_falhas=0
+t=2725.935s seq=68137 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.79 hPa T=25.65 C h=3.82 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 78 ms
+  radio: ok tx=25222 tempo_no_ar=109 ms reinicios=0 | i2c_erros=0 nacks=2726 bmp_falhas=0
+t=2726.935s seq=68162 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.79 hPa T=25.65 C h=3.84 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 75 ms
+  radio: ok tx=25231 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2728 bmp_falhas=0
+t=2727.935s seq=68187 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.77 hPa T=25.64 C h=3.98 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 73 ms
+  radio: ok tx=25240 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2728 bmp_falhas=0
+t=2728.935s seq=68212 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.64 C h=3.71 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 74 ms
+  radio: ok tx=25249 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2730 bmp_falhas=0
+t=2729.935s seq=68237 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.64 C h=3.77 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 74 ms
+  radio: ok tx=25259 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2730 bmp_falhas=0
+t=2730.935s seq=68262 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.65 C h=3.88 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 73 ms
+  radio: ok tx=25268 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2732 bmp_falhas=0
+t=2731.935s seq=68287 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.79 hPa T=25.64 C h=3.83 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 75 ms
+  radio: ok tx=25277 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2732 bmp_falhas=0
+t=2732.935s seq=68312 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.64 C h=3.88 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 73 ms
+  radio: ok tx=25286 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2734 bmp_falhas=0
+t=2733.935s seq=68337 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.64 C h=3.75 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 74 ms
+  radio: ok tx=25296 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2734 bmp_falhas=0
+t=2734.935s seq=68362 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.64 C h=3.90 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 74 ms
+  radio: ok tx=25305 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2736 bmp_falhas=0
+t=2735.935s seq=68387 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.81 hPa T=25.63 C h=3.62 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 73 ms
+  radio: ok tx=25314 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2736 bmp_falhas=0
+t=2736.935s seq=68412 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.77 hPa T=25.61 C h=3.98 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 71 ms
+  radio: ok tx=25323 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2738 bmp_falhas=0
+t=2737.935s seq=68437 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.79 hPa T=25.61 C h=3.82 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 72 ms
+  radio: ok tx=25333 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2738 bmp_falhas=0
+t=2738.935s seq=68462 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.77 hPa T=25.59 C h=4.00 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 72 ms
+  radio: ok tx=25342 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2740 bmp_falhas=0
+t=2739.935s seq=68487 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.59 C h=3.87 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 72 ms
+  radio: ok tx=25351 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2740 bmp_falhas=0
+t=2740.935s seq=68512 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.64 C h=3.86 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 76 ms
+  radio: ok tx=25360 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2742 bmp_falhas=0
+t=2741.935s seq=68537 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.76 hPa T=25.63 C h=4.06 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 74 ms
+  radio: ok tx=25370 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2742 bmp_falhas=0
+t=2742.935s seq=68562 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.77 hPa T=25.62 C h=4.04 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 73 ms
+  radio: ok tx=25379 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2744 bmp_falhas=0
+t=2743.935s seq=68587 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.64 C h=3.76 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 73 ms
+  radio: ok tx=25388 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2744 bmp_falhas=0
+t=2744.935s seq=68612 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.81 hPa T=25.63 C h=3.67 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 72 ms
+  radio: ok tx=25397 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2746 bmp_falhas=0
+t=2745.935s seq=68637 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.63 C h=3.87 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 70 ms
+  radio: ok tx=25407 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2746 bmp_falhas=0
+t=2746.935s seq=68662 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.64 C h=3.77 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 71 ms
+  radio: ok tx=25416 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2748 bmp_falhas=0
+t=2747.935s seq=68687 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.64 C h=3.77 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 74 ms
+  radio: ok tx=25425 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2748 bmp_falhas=0
+t=2748.935s seq=68712 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.79 hPa T=25.65 C h=3.86 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 73 ms
+  radio: ok tx=25434 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2750 bmp_falhas=0
+t=2749.935s seq=68737 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.78 hPa T=25.64 C h=3.91 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 73 ms
+  radio: ok tx=25444 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2750 bmp_falhas=0
+t=2750.935s seq=68762 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.63 C h=3.77 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 73 ms
+  radio: ok tx=25453 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2752 bmp_falhas=0
+t=2751.935s seq=68787 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.80 hPa T=25.63 C h=3.72 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 72 ms
+  radio: ok tx=25462 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2752 bmp_falhas=0
+t=2752.935s seq=68812 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.74 hPa T=25.60 C h=4.28 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 72 ms
+  radio: ok tx=25471 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2754 bmp_falhas=0
+t=2753.935s seq=68837 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.72 hPa T=25.59 C h=4.47 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 70 ms
+  radio: ok tx=25481 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2754 bmp_falhas=0
+t=2754.935s seq=68862 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.59 C h=4.14 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 70 ms
+  radio: ok tx=25490 tempo_no_ar=109 ms reinicios=0 | i2c_erros=0 nacks=2756 bmp_falhas=0
+t=2755.935s seq=68887 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.72 hPa T=25.57 C h=4.48 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=25499 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2756 bmp_falhas=0
+t=2756.935s seq=68912 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.73 hPa T=25.57 C h=4.33 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=25508 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2758 bmp_falhas=0
+t=2757.935s seq=68937 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.59 C h=4.21 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 68 ms
+  radio: ok tx=25518 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2758 bmp_falhas=0
+t=2758.935s seq=68962 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.72 hPa T=25.58 C h=4.48 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 65 ms
+  radio: ok tx=25527 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2760 bmp_falhas=0
+t=2759.935s seq=68987 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.71 hPa T=25.57 C h=4.53 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=25536 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2760 bmp_falhas=0
+t=2760.935s seq=69012 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.71 hPa T=25.56 C h=4.51 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 65 ms
+  radio: ok tx=25546 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2762 bmp_falhas=0
+t=2761.935s seq=69037 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.58 C h=4.19 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 68 ms
+  radio: ok tx=25555 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2762 bmp_falhas=0
+t=2762.935s seq=69062 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.74 hPa T=25.59 C h=4.23 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 69 ms
+  radio: ok tx=25564 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2764 bmp_falhas=0
+t=2763.935s seq=69087 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.72 hPa T=25.59 C h=4.43 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 70 ms
+  radio: ok tx=25573 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2764 bmp_falhas=0
+t=2764.935s seq=69112 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.74 hPa T=25.59 C h=4.28 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 69 ms
+  radio: ok tx=25583 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2766 bmp_falhas=0
+t=2765.935s seq=69137 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.73 hPa T=25.60 C h=4.36 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 70 ms
+  radio: ok tx=25592 tempo_no_ar=109 ms reinicios=0 | i2c_erros=0 nacks=2766 bmp_falhas=0
+t=2766.935s seq=69162 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.74 hPa T=25.61 C h=4.25 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 70 ms
+  radio: ok tx=25601 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2768 bmp_falhas=0
+t=2767.935s seq=69187 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.74 hPa T=25.60 C h=4.27 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 70 ms
+  radio: ok tx=25610 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2768 bmp_falhas=0
+t=2768.935s seq=69212 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.61 C h=4.20 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 68 ms
+  radio: ok tx=25620 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2770 bmp_falhas=0
+t=2769.935s seq=69237 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.61 C h=4.22 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 65 ms
+  radio: ok tx=25629 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2770 bmp_falhas=0
+t=2770.935s seq=69262 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.74 hPa T=25.60 C h=4.24 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 68 ms
+  radio: ok tx=25638 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2772 bmp_falhas=0
+t=2771.935s seq=69287 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.60 C h=4.14 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=25647 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2772 bmp_falhas=0
+t=2772.935s seq=69312 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.76 hPa T=25.60 C h=4.07 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=25657 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2774 bmp_falhas=0
+t=2773.935s seq=69337 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.76 hPa T=25.60 C h=4.07 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=25666 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2774 bmp_falhas=0
+t=2774.935s seq=69362 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.59 C h=4.15 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 64 ms
+  radio: ok tx=25675 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2776 bmp_falhas=0
+t=2775.935s seq=69387 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.74 hPa T=25.59 C h=4.25 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 64 ms
+  radio: ok tx=25684 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2776 bmp_falhas=0
+t=2776.935s seq=69412 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.73 hPa T=25.59 C h=4.38 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=25694 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2778 bmp_falhas=0
+t=2777.935s seq=69437 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.59 C h=4.20 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 67 ms
+  radio: ok tx=25703 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2778 bmp_falhas=0
+t=2778.935s seq=69462 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.58 C h=4.17 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 67 ms
+  radio: ok tx=25712 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2780 bmp_falhas=0
+t=2779.935s seq=69487 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.72 hPa T=25.58 C h=4.42 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=25721 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2780 bmp_falhas=0
+t=2780.935s seq=69512 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.74 hPa T=25.57 C h=4.26 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=25731 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2782 bmp_falhas=0
+t=2781.935s seq=69537 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.73 hPa T=25.57 C h=4.37 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 67 ms
+  radio: ok tx=25740 tempo_no_ar=109 ms reinicios=0 | i2c_erros=0 nacks=2782 bmp_falhas=0
+t=2782.935s seq=69562 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.74 hPa T=25.56 C h=4.31 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 67 ms
+  radio: ok tx=25749 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2784 bmp_falhas=0
+t=2783.935s seq=69587 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.55 C h=4.20 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 65 ms
+  radio: ok tx=25758 tempo_no_ar=109 ms reinicios=0 | i2c_erros=0 nacks=2784 bmp_falhas=0
+t=2784.935s seq=69612 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.55 C h=4.22 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=25768 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2786 bmp_falhas=0
+t=2785.935s seq=69637 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.75 hPa T=25.54 C h=4.19 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=25777 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2786 bmp_falhas=0
+t=2786.935s seq=69662 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.74 hPa T=25.53 C h=4.28 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 63 ms
+  radio: ok tx=25786 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2788 bmp_falhas=0
+t=2787.935s seq=69687 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.73 hPa T=25.52 C h=4.32 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 67 ms
+  radio: ok tx=25795 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2788 bmp_falhas=0
+t=2788.935s seq=69712 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.72 hPa T=25.51 C h=4.47 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 65 ms
+  radio: ok tx=25805 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2790 bmp_falhas=0
+t=2789.935s seq=69737 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.72 hPa T=25.50 C h=4.42 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 64 ms
+  radio: ok tx=25814 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2790 bmp_falhas=0
+t=2790.935s seq=69762 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.71 hPa T=25.48 C h=4.51 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 67 ms
+  radio: ok tx=25823 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2792 bmp_falhas=0
+t=2791.935s seq=69787 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.71 hPa T=25.47 C h=4.57 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=25832 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2792 bmp_falhas=0
+t=2792.935s seq=69812 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.72 hPa T=25.47 C h=4.42 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 65 ms
+  radio: ok tx=25842 tempo_no_ar=109 ms reinicios=0 | i2c_erros=0 nacks=2794 bmp_falhas=0
+t=2793.935s seq=69837 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.70 hPa T=25.45 C h=4.63 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 65 ms
+  radio: ok tx=25851 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2794 bmp_falhas=0
+t=2794.935s seq=69862 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.72 hPa T=25.44 C h=4.47 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 68 ms
+  radio: ok tx=25860 tempo_no_ar=109 ms reinicios=0 | i2c_erros=0 nacks=2796 bmp_falhas=0
+t=2795.935s seq=69887 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.71 hPa T=25.43 C h=4.50 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 67 ms
+  radio: ok tx=25869 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2796 bmp_falhas=0
+t=2796.935s seq=69912 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.72 hPa T=25.42 C h=4.43 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=25879 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2798 bmp_falhas=0
+t=2797.935s seq=69937 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.71 hPa T=25.41 C h=4.57 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 64 ms
+  radio: ok tx=25888 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2798 bmp_falhas=0
+t=2798.935s seq=69962 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.71 hPa T=25.40 C h=4.56 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 63 ms
+  radio: ok tx=25897 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2800 bmp_falhas=0
+t=2799.935s seq=69987 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.71 hPa T=25.39 C h=4.56 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 63 ms
+  radio: ok tx=25906 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2800 bmp_falhas=0
+t=2800.935s seq=70012 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.71 hPa T=25.38 C h=4.58 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 64 ms
+  radio: ok tx=25916 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2802 bmp_falhas=0
+t=2801.935s seq=70037 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.70 hPa T=25.37 C h=4.59 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 65 ms
+  radio: ok tx=25925 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2802 bmp_falhas=0
+t=2802.935s seq=70062 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.71 hPa T=25.37 C h=4.55 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 65 ms
+  radio: ok tx=25934 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2804 bmp_falhas=0
+t=2803.935s seq=70087 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.70 hPa T=25.36 C h=4.60 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 67 ms
+  radio: ok tx=25943 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2804 bmp_falhas=0
+t=2804.935s seq=70112 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.68 hPa T=25.36 C h=4.77 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=25953 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2806 bmp_falhas=0
+t=2805.935s seq=70137 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.70 hPa T=25.36 C h=4.65 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 67 ms
+  radio: ok tx=25962 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2806 bmp_falhas=0
+t=2806.935s seq=70162 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.68 hPa T=25.35 C h=4.78 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=25971 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2808 bmp_falhas=0
+t=2807.935s seq=70187 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.71 hPa T=25.36 C h=4.53 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 65 ms
+  radio: ok tx=25980 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2808 bmp_falhas=0
+t=2808.935s seq=70212 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.70 hPa T=25.35 C h=4.60 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=25990 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2810 bmp_falhas=0
+t=2809.935s seq=70237 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.70 hPa T=25.34 C h=4.61 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 65 ms
+  radio: ok tx=25999 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2810 bmp_falhas=0
+t=2810.935s seq=70262 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.71 hPa T=25.34 C h=4.54 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=26008 tempo_no_ar=109 ms reinicios=0 | i2c_erros=0 nacks=2812 bmp_falhas=0
+t=2811.935s seq=70287 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.70 hPa T=25.33 C h=4.67 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 67 ms
+  radio: ok tx=26017 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2812 bmp_falhas=0
+t=2812.935s seq=70312 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.69 hPa T=25.32 C h=4.74 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 62 ms
+  radio: ok tx=26027 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2814 bmp_falhas=0
+t=2813.935s seq=70337 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.71 hPa T=25.33 C h=4.58 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 62 ms
+  radio: ok tx=26036 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2814 bmp_falhas=0
+t=2814.935s seq=70362 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.69 hPa T=25.33 C h=4.73 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 64 ms
+  radio: ok tx=26045 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2816 bmp_falhas=0
+t=2815.935s seq=70387 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.69 hPa T=25.34 C h=4.70 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 64 ms
+  radio: ok tx=26054 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2816 bmp_falhas=0
+t=2816.935s seq=70412 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.70 hPa T=25.35 C h=4.66 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 62 ms
+  radio: ok tx=26064 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2818 bmp_falhas=0
+t=2817.935s seq=70437 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.69 hPa T=25.35 C h=4.70 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 62 ms
+  radio: ok tx=26073 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2818 bmp_falhas=0
+t=2818.935s seq=70462 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.71 hPa T=25.36 C h=4.56 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 65 ms
+  radio: ok tx=26082 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2820 bmp_falhas=0
+t=2819.935s seq=70487 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.71 hPa T=25.37 C h=4.55 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 65 ms
+  radio: ok tx=26092 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2820 bmp_falhas=0
+t=2820.935s seq=70512 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.70 hPa T=25.36 C h=4.59 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 64 ms
+  radio: ok tx=26101 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2822 bmp_falhas=0
+t=2821.935s seq=70537 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.71 hPa T=25.36 C h=4.53 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 65 ms
+  radio: ok tx=26110 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2822 bmp_falhas=0
+t=2822.935s seq=70562 SOLO [BARO imu- mag- gnss-] flags=0x04
+  baro: P=932.70 hPa T=25.36 C h=4.61 m (p0=933.21 hPa)
+  acel: 0.000, 0.000, 0.000 g |a|=0.000 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 0.0, 0.0, 0.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 66 ms
+  radio: ok tx=26119 tempo_no_ar=108 ms reinicios=0 | i2c_erros=0 nacks=2824 bmp_falhas=0

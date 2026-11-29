@@ -1,0 +1,9 @@
+﻿{
+    "taxa_pacotes_por_s":  9.2586,
+    "pacotes":  537,
+    "segundos_mcu":  58,
+    "data":  "2026-11-26T01:13:02",
+    "sf":  7,
+    "freq_hz":  915200000,
+    "obs":  "relÃ³gio do STM32 (HSE 25 MHz)"
+}

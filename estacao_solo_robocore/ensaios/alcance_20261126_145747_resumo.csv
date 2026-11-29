@@ -1,0 +1,4 @@
+faixa_m;enviados_tcc;recebidos_tcc;TR_%;RSSI_medio_dBm;RSSI_min_dBm;SNR_medio_dB;pacotes_devkit
+0–250;4293;4122;96,0;-46,2;-130;6,0;1355
+250–500;1541;1133;73,5;-114,4;-130;0,1;346
+500–750;796;335;42,1;-121,4;-131;-5,6;88

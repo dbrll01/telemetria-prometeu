@@ -1,0 +1,482 @@
+﻿sim: tocando o voo 3056 (71 s, apogeu do log 220.53 m); p0 recalibrado com a rampa do voo
+t=554.095s seq=13841 SOLO [baro- IMU mag- gnss-] flags=0x08  SIM voo 3056 0.40/71.84 s
+  baro: P=1021.81 hPa T=23.96 C h=0.00 m (calibrando p0)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 1.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 39 ms
+  radio: ok [DEVKIT fcnt=2215] tx=2215 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=556 bmp_falhas=0
+t=555.095s seq=13866 SOLO [BARO IMU mag- gnss-] flags=0x0C  SIM voo 3056 1.40/71.84 s
+  baro: P=1021.81 hPa T=23.98 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 5.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 38 ms
+  radio: ok [DEVKIT fcnt=2219] tx=2219 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=556 bmp_falhas=0
+t=556.095s seq=13891 SOLO [BARO IMU mag- gnss-] flags=0x0C  SIM voo 3056 2.40/71.84 s
+  baro: P=1021.81 hPa T=23.95 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 9.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 39 ms
+  radio: ok [DEVKIT fcnt=2223] tx=2223 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=558 bmp_falhas=0
+t=557.095s seq=13916 SOLO [BARO IMU mag- gnss-] flags=0x0C  SIM voo 3056 3.40/71.84 s
+  baro: P=1021.81 hPa T=23.98 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 12.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 35 ms
+  radio: ok [DEVKIT fcnt=2227] tx=2227 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=558 bmp_falhas=0
+t=558.095s seq=13941 SOLO [BARO IMU mag- gnss-] flags=0x0C  SIM voo 3056 4.40/71.84 s
+  baro: P=1021.81 hPa T=23.94 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 16.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 34 ms
+  radio: ok [DEVKIT fcnt=2231] tx=2231 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=560 bmp_falhas=0
+t=559.095s seq=13966 SOLO [BARO IMU mag- gnss-] flags=0x0C  SIM voo 3056 5.40/71.84 s
+  baro: P=1021.81 hPa T=23.92 C h=-0.01 m (p0=1021.81 hPa)
+  acel: -0.812, -0.484, -0.151 g |a|=0.957 g  giro: -0.6, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 20.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 33 ms
+  radio: ok [DEVKIT fcnt=2235] tx=2235 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=560 bmp_falhas=0
+t=560.095s seq=13991 SOLO [BARO IMU mag- gnss-] flags=0x0C  SIM voo 3056 6.40/71.84 s
+  baro: P=1021.81 hPa T=23.95 C h=-0.01 m (p0=1021.81 hPa)
+  acel: -0.810, -0.501, -0.137 g |a|=0.962 g  giro: 0.0, 0.7, 0.0 dps
+  mag: 4915.0, 0.3, 24.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 33 ms
+  radio: ok [DEVKIT fcnt=2239] tx=2239 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=562 bmp_falhas=0
+t=561.095s seq=14016 SOLO [BARO IMU mag- gnss-] flags=0x0C  SIM voo 3056 7.40/71.84 s
+  baro: P=1021.81 hPa T=23.93 C h=-0.01 m (p0=1021.81 hPa)
+  acel: -0.814, -0.489, -0.138 g |a|=0.959 g  giro: 0.0, 0.3, 0.0 dps
+  mag: 4915.0, 0.3, 27.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 35 ms
+  radio: ok [DEVKIT fcnt=2243] tx=2243 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=562 bmp_falhas=0
+t=562.095s seq=14041 SOLO [BARO IMU mag- gnss-] flags=0x0C  SIM voo 3056 8.40/71.84 s
+  baro: P=1021.81 hPa T=23.93 C h=-0.01 m (p0=1021.81 hPa)
+  acel: -0.811, -0.489, -0.144 g |a|=0.957 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 31.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 37 ms
+  radio: ok [DEVKIT fcnt=2247] tx=2247 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=564 bmp_falhas=0
+t=563.095s seq=14066 SOLO [BARO IMU mag- gnss-] flags=0x0C  SIM voo 3056 9.40/71.84 s
+  baro: P=1021.83 hPa T=23.92 C h=-0.22 m (p0=1021.81 hPa)
+  acel: -0.814, -0.496, -0.144 g |a|=0.964 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 35.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 35 ms
+  radio: ok [DEVKIT fcnt=2251] tx=2251 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=564 bmp_falhas=0
+t=564.095s seq=14091 SUBIDA [BARO IMU mag- gnss-] flags=0x0D  SIM voo 3056 10.40/71.84 s
+  baro: P=1019.22 hPa T=23.98 C h=21.36 m (p0=1021.81 hPa)
+  acel: -3.250, -1.873, -0.690 g |a|=3.814 g  giro: -314.7, -202.5, -20.9 dps
+  mag: 4915.0, 0.3, 39.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 37 ms
+  radio: ok [DEVKIT fcnt=2255] tx=2255 tempo_no_ar=72 ms reinicios=0 | i2c_erros=0 nacks=566 bmp_falhas=0
+t=565.095s seq=14116 SUBIDA [BARO IMU mag- gnss-] flags=0x0D  SIM voo 3056 11.40/71.84 s
+  baro: P=1012.75 hPa T=23.96 C h=75.03 m (p0=1021.81 hPa)
+  acel: -2.714, -1.528, -0.409 g |a|=3.141 g  giro: -526.8, -342.5, -103.6 dps
+  mag: 4915.0, 0.3, 42.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 35 ms
+  radio: ok [DEVKIT fcnt=2259] tx=2259 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=566 bmp_falhas=0
+t=566.095s seq=14141 SUBIDA [BARO IMU mag- gnss-] flags=0x0D  SIM voo 3056 12.40/71.84 s
+  baro: P=1005.98 hPa T=23.91 C h=131.46 m (p0=1021.81 hPa)
+  acel: 0.699, 0.505, 0.133 g |a|=0.872 g  giro: -310.9, -196.3, -55.3 dps
+  mag: 4915.0, 0.3, 46.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 32 ms
+  radio: ok [DEVKIT fcnt=2263] tx=2263 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=568 bmp_falhas=0
+t=567.095s seq=14166 SUBIDA [BARO IMU mag- gnss-] flags=0x0D  SIM voo 3056 13.40/71.84 s
+  baro: P=1001.13 hPa T=23.91 C h=172.07 m (p0=1021.81 hPa)
+  acel: 0.351, 0.244, 0.078 g |a|=0.434 g  giro: -186.9, -124.9, -36.4 dps
+  mag: 4915.0, 0.3, 50.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 23 ms
+  radio: ok [DEVKIT fcnt=2267] tx=2267 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=568 bmp_falhas=0
+t=568.095s seq=14191 SUBIDA [BARO IMU mag- gnss-] flags=0x0D  SIM voo 3056 14.40/71.84 s
+  baro: P=997.90 hPa T=23.92 C h=199.21 m (p0=1021.81 hPa)
+  acel: 0.137, 0.136, 0.047 g |a|=0.198 g  giro: -116.3, -77.3, -14.6 dps
+  mag: 4915.0, 0.3, 54.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 23 ms
+  radio: ok [DEVKIT fcnt=2271] tx=2271 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=570 bmp_falhas=0
+t=569.095s seq=14216 SUBIDA [BARO IMU mag- gnss-] flags=0x0D  SIM voo 3056 15.40/71.84 s
+  baro: P=996.03 hPa T=23.92 C h=215.01 m (p0=1021.81 hPa)
+  acel: 0.054, 0.066, 0.022 g |a|=0.088 g  giro: -49.2, -75.9, -25.9 dps
+  mag: 4915.0, 0.3, 57.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 22 ms
+  radio: ok [DEVKIT fcnt=2275] tx=2275 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=570 bmp_falhas=0
+t=570.095s seq=14241 SUBIDA [BARO IMU mag- gnss-] flags=0x0D  SIM voo 3056 16.40/71.84 s
+  baro: P=995.42 hPa T=23.97 C h=220.13 m (p0=1021.81 hPa)
+  acel: 3.156, 3.911, 1.412 g |a|=5.220 g  giro: -1998.0, -831.3, 334.0 dps
+  mag: 4915.0, 0.3, 61.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 23 ms
+  radio: ok [DEVKIT fcnt=2279] tx=2279 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=572 bmp_falhas=0
+t=571.095s seq=14266 SUBIDA [BARO IMU mag- gnss-] flags=0x0D  SIM voo 3056 17.40/71.84 s
+  baro: P=995.59 hPa T=23.94 C h=218.69 m (p0=1021.81 hPa)
+  acel: 0.848, 0.711, 0.443 g |a|=1.192 g  giro: 1288.2, 619.0, -498.7 dps
+  mag: 4915.0, 0.3, 65.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 30 ms
+  radio: ok [DEVKIT fcnt=2283] tx=2283 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=572 bmp_falhas=0
+t=572.095s seq=14291 SUBIDA [BARO IMU mag- gnss-] flags=0x0D  SIM voo 3056 18.40/71.84 s
+  baro: P=996.05 hPa T=23.94 C h=214.85 m (p0=1021.81 hPa)
+  acel: 0.597, 0.771, 0.065 g |a|=0.977 g  giro: 775.6, 287.3, 60.6 dps
+  mag: 4915.0, 0.3, 69.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 31 ms
+  radio: ok [DEVKIT fcnt=2287] tx=2287 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=574 bmp_falhas=0
+t=573.095s seq=14316 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 19.40/71.84 s
+  baro: P=996.65 hPa T=23.95 C h=209.73 m (p0=1021.81 hPa)
+  acel: 1.058, 0.586, 0.031 g |a|=1.209 g  giro: -504.2, -264.5, 23.6 dps
+  mag: 4915.0, 0.3, 72.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 29 ms
+  radio: ok [DEVKIT fcnt=2291] tx=2291 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=574 bmp_falhas=0
+t=574.095s seq=14341 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 20.40/71.84 s
+  baro: P=997.20 hPa T=23.93 C h=205.09 m (p0=1021.81 hPa)
+  acel: 0.860, 0.422, 0.087 g |a|=0.961 g  giro: -82.8, 121.4, -25.1 dps
+  mag: 4915.0, 0.3, 76.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 26 ms
+  radio: ok [DEVKIT fcnt=2295] tx=2295 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=576 bmp_falhas=0
+t=575.095s seq=14366 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 21.40/71.84 s
+  baro: P=997.75 hPa T=23.98 C h=200.51 m (p0=1021.81 hPa)
+  acel: 0.958, 0.553, 0.094 g |a|=1.110 g  giro: -387.3, -200.4, 90.4 dps
+  mag: 4915.0, 0.3, 80.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 25 ms
+  radio: ok [DEVKIT fcnt=2299] tx=2299 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=576 bmp_falhas=0
+t=576.095s seq=14391 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 22.40/71.84 s
+  baro: P=998.27 hPa T=23.95 C h=196.10 m (p0=1021.81 hPa)
+  acel: 0.916, 0.500, 0.080 g |a|=1.046 g  giro: 133.2, 200.3, -69.2 dps
+  mag: 4915.0, 0.3, 84.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 24 ms
+  radio: ok [DEVKIT fcnt=2303] tx=2303 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=578 bmp_falhas=0
+t=577.095s seq=14416 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 23.40/71.84 s
+  baro: P=998.80 hPa T=23.95 C h=191.71 m (p0=1021.81 hPa)
+  acel: 1.183, 0.728, 0.130 g |a|=1.395 g  giro: -798.0, -426.5, 157.8 dps
+  mag: 4915.0, 0.3, 87.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 31 ms
+  radio: ok [DEVKIT fcnt=2307] tx=2307 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=578 bmp_falhas=0
+t=578.095s seq=14441 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 24.40/71.84 s
+  baro: P=999.38 hPa T=23.97 C h=186.84 m (p0=1021.81 hPa)
+  acel: 1.011, 0.641, -0.009 g |a|=1.197 g  giro: -1080.5, -446.8, -141.4 dps
+  mag: 4915.0, 0.3, 91.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 36 ms
+  radio: ok [DEVKIT fcnt=2311] tx=2311 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=580 bmp_falhas=0
+t=579.095s seq=14466 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 25.40/71.84 s
+  baro: P=999.94 hPa T=23.96 C h=182.05 m (p0=1021.81 hPa)
+  acel: 0.822, 0.460, 0.011 g |a|=0.942 g  giro: 245.9, 74.8, -18.1 dps
+  mag: 4915.0, 0.3, 95.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 35 ms
+  radio: ok [DEVKIT fcnt=2315] tx=2315 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=580 bmp_falhas=0
+t=580.095s seq=14491 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 26.40/71.84 s
+  baro: P=1000.54 hPa T=24.00 C h=177.06 m (p0=1021.81 hPa)
+  acel: 0.986, 0.688, 0.014 g |a|=1.202 g  giro: -161.8, -100.7, -40.4 dps
+  mag: 4915.0, 0.3, 99.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 32 ms
+  radio: ok [DEVKIT fcnt=2319] tx=2319 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=582 bmp_falhas=0
+t=581.095s seq=14516 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 27.40/71.84 s
+  baro: P=1001.14 hPa T=23.98 C h=172.02 m (p0=1021.81 hPa)
+  acel: 0.892, 0.409, 0.014 g |a|=0.981 g  giro: 148.3, 89.2, -84.3 dps
+  mag: 4915.0, 0.3, 102.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 32 ms
+  radio: ok [DEVKIT fcnt=2323] tx=2323 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=582 bmp_falhas=0
+t=582.095s seq=14541 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 28.40/71.84 s
+  baro: P=1001.73 hPa T=23.98 C h=167.06 m (p0=1021.81 hPa)
+  acel: 0.782, 0.433, 0.033 g |a|=0.894 g  giro: -175.7, -101.7, 41.2 dps
+  mag: 4915.0, 0.3, 106.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 34 ms
+  radio: ok [DEVKIT fcnt=2327] tx=2327 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=584 bmp_falhas=0
+t=583.095s seq=14566 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 29.40/71.84 s
+  baro: P=1002.34 hPa T=24.02 C h=161.98 m (p0=1021.81 hPa)
+  acel: 0.916, 0.484, 0.025 g |a|=1.036 g  giro: -263.6, -49.8, 86.3 dps
+  mag: 4915.0, 0.3, 110.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 35 ms
+  radio: ok [DEVKIT fcnt=2331] tx=2331 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=584 bmp_falhas=0
+t=584.095s seq=14591 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 30.40/71.84 s
+  baro: P=1002.94 hPa T=24.01 C h=156.94 m (p0=1021.81 hPa)
+  acel: 0.931, 0.449, 0.022 g |a|=1.033 g  giro: 115.9, 107.5, -133.2 dps
+  mag: 4915.0, 0.3, 114.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 38 ms
+  radio: ok [DEVKIT fcnt=2335] tx=2335 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=586 bmp_falhas=0
+t=585.095s seq=14616 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 31.40/71.84 s
+  baro: P=1003.53 hPa T=24.05 C h=151.97 m (p0=1021.81 hPa)
+  acel: 1.113, 0.577, 0.066 g |a|=1.255 g  giro: -519.4, -174.5, 161.4 dps
+  mag: 4915.0, 0.3, 117.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 35 ms
+  radio: ok [DEVKIT fcnt=2339] tx=2339 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=586 bmp_falhas=0
+t=586.095s seq=14641 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 32.40/71.84 s
+  baro: P=1004.14 hPa T=24.02 C h=146.85 m (p0=1021.81 hPa)
+  acel: 0.906, 0.484, 0.052 g |a|=1.028 g  giro: 37.5, -17.8, 22.5 dps
+  mag: 4915.0, 0.3, 121.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 37 ms
+  radio: ok [DEVKIT fcnt=2343] tx=2343 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=588 bmp_falhas=0
+t=587.095s seq=14666 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 33.40/71.84 s
+  baro: P=1004.77 hPa T=24.01 C h=141.62 m (p0=1021.81 hPa)
+  acel: 1.071, 0.630, 0.141 g |a|=1.250 g  giro: 359.3, 40.9, -66.4 dps
+  mag: 4915.0, 0.3, 125.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 35 ms
+  radio: ok [DEVKIT fcnt=2347] tx=2347 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=588 bmp_falhas=0
+t=588.095s seq=14691 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 34.40/71.84 s
+  baro: P=1005.38 hPa T=24.06 C h=136.52 m (p0=1021.81 hPa)
+  acel: 0.874, 0.541, 0.009 g |a|=1.027 g  giro: -91.0, -84.8, 27.0 dps
+  mag: 4915.0, 0.3, 129.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 34 ms
+  radio: ok [DEVKIT fcnt=2351] tx=2351 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=590 bmp_falhas=0
+t=589.095s seq=14716 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 35.40/71.84 s
+  baro: P=1005.98 hPa T=24.04 C h=131.50 m (p0=1021.81 hPa)
+  acel: 0.845, 0.458, 0.005 g |a|=0.961 g  giro: -188.7, -95.9, 54.2 dps
+  mag: 4915.0, 0.3, 132.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 31 ms
+  radio: ok [DEVKIT fcnt=2355] tx=2355 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=590 bmp_falhas=0
+t=590.095s seq=14741 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 36.40/71.84 s
+  baro: P=1006.57 hPa T=24.07 C h=126.50 m (p0=1021.81 hPa)
+  acel: 0.896, 0.458, 0.097 g |a|=1.010 g  giro: -388.2, -155.4, 107.1 dps
+  mag: 4915.0, 0.3, 136.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 30 ms
+  radio: ok [DEVKIT fcnt=2359] tx=2359 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=592 bmp_falhas=0
+t=591.095s seq=14766 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 37.40/71.84 s
+  baro: P=1007.17 hPa T=24.04 C h=121.53 m (p0=1021.81 hPa)
+  acel: 0.980, 0.585, -0.048 g |a|=1.142 g  giro: 233.1, 325.1, 11.8 dps
+  mag: 4915.0, 0.3, 140.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 34 ms
+  radio: ok [DEVKIT fcnt=2363] tx=2363 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=592 bmp_falhas=0
+t=592.095s seq=14791 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 38.40/71.84 s
+  baro: P=1007.73 hPa T=24.03 C h=116.87 m (p0=1021.81 hPa)
+  acel: 1.048, 0.413, -0.001 g |a|=1.126 g  giro: 135.6, 80.4, -69.6 dps
+  mag: 4915.0, 0.3, 144.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 37 ms
+  radio: ok [DEVKIT fcnt=2367] tx=2367 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=594 bmp_falhas=0
+t=593.095s seq=14816 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 39.40/71.84 s
+  baro: P=1008.34 hPa T=24.06 C h=111.76 m (p0=1021.81 hPa)
+  acel: 1.057, 0.307, 0.159 g |a|=1.112 g  giro: -34.6, -126.9, -15.3 dps
+  mag: 4915.0, 0.3, 147.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 33 ms
+  radio: ok [DEVKIT fcnt=2371] tx=2371 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=594 bmp_falhas=0
+t=594.095s seq=14841 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 40.40/71.84 s
+  baro: P=1008.92 hPa T=24.03 C h=106.89 m (p0=1021.81 hPa)
+  acel: 0.693, 0.442, 0.021 g |a|=0.822 g  giro: 368.9, 166.0, -46.2 dps
+  mag: 4915.0, 0.3, 151.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 37 ms
+  radio: ok [DEVKIT fcnt=2375] tx=2375 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=596 bmp_falhas=0
+t=595.095s seq=14866 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 41.40/71.84 s
+  baro: P=1009.56 hPa T=24.05 C h=101.60 m (p0=1021.81 hPa)
+  acel: 1.042, 0.319, 0.058 g |a|=1.091 g  giro: 195.1, 118.1, -88.0 dps
+  mag: 4915.0, 0.3, 155.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 35 ms
+  radio: ok [DEVKIT fcnt=2379] tx=2379 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=596 bmp_falhas=0
+t=596.095s seq=14891 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 42.40/71.84 s
+  baro: P=1010.23 hPa T=24.04 C h=96.00 m (p0=1021.81 hPa)
+  acel: 0.969, 0.306, -0.019 g |a|=1.016 g  giro: 149.9, 173.5, -120.1 dps
+  mag: 4915.0, 0.3, 159.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 34 ms
+  radio: ok [DEVKIT fcnt=2383] tx=2383 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=598 bmp_falhas=0
+t=597.095s seq=14916 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 43.40/71.84 s
+  baro: P=1010.87 hPa T=24.00 C h=90.67 m (p0=1021.81 hPa)
+  acel: 0.930, 0.413, 0.053 g |a|=1.018 g  giro: 98.0, -34.6, 55.4 dps
+  mag: 4915.0, 0.3, 162.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 32 ms
+  radio: ok [DEVKIT fcnt=2387] tx=2387 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=598 bmp_falhas=0
+t=598.095s seq=14941 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 44.40/71.84 s
+  baro: P=1011.49 hPa T=24.06 C h=85.54 m (p0=1021.81 hPa)
+  acel: 0.863, 0.446, 0.108 g |a|=0.977 g  giro: 199.7, 87.9, -174.0 dps
+  mag: 4915.0, 0.3, 166.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 34 ms
+  radio: ok [DEVKIT fcnt=2391] tx=2391 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=600 bmp_falhas=0
+t=599.095s seq=14966 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 45.40/71.84 s
+  baro: P=1012.09 hPa T=24.02 C h=80.53 m (p0=1021.81 hPa)
+  acel: 0.849, 0.471, 0.049 g |a|=0.972 g  giro: 109.8, 61.8, -3.6 dps
+  mag: 4915.0, 0.3, 170.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 32 ms
+  radio: ok [DEVKIT fcnt=2395] tx=2395 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=600 bmp_falhas=0
+t=600.095s seq=14991 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 46.40/71.84 s
+  baro: P=1012.71 hPa T=24.01 C h=75.36 m (p0=1021.81 hPa)
+  acel: 1.007, 0.448, 0.097 g |a|=1.106 g  giro: 126.0, -2.5, 8.9 dps
+  mag: 4915.0, 0.3, 174.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 31 ms
+  radio: ok [DEVKIT fcnt=2399] tx=2399 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=602 bmp_falhas=0
+t=601.095s seq=15016 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 47.40/71.84 s
+  baro: P=1013.32 hPa T=24.00 C h=70.28 m (p0=1021.81 hPa)
+  acel: 1.052, 0.601, 0.117 g |a|=1.217 g  giro: 414.8, 156.1, -200.4 dps
+  mag: 4915.0, 0.3, 177.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 29 ms
+  radio: ok [DEVKIT fcnt=2403] tx=2403 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=602 bmp_falhas=0
+t=602.095s seq=15041 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 48.40/71.84 s
+  baro: P=1013.98 hPa T=23.99 C h=64.80 m (p0=1021.81 hPa)
+  acel: 1.007, 0.577, 0.037 g |a|=1.161 g  giro: -457.8, -137.0, 142.8 dps
+  mag: 4915.0, 0.3, 181.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 31 ms
+  radio: ok [DEVKIT fcnt=2407] tx=2407 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=604 bmp_falhas=0
+t=603.095s seq=15066 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 49.40/71.84 s
+  baro: P=1014.66 hPa T=24.03 C h=59.17 m (p0=1021.81 hPa)
+  acel: 1.169, 0.624, 0.031 g |a|=1.325 g  giro: -47.1, 46.8, 105.2 dps
+  mag: 4915.0, 0.3, 185.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 30 ms
+  radio: ok [DEVKIT fcnt=2411] tx=2411 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=604 bmp_falhas=0
+t=604.095s seq=15091 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 50.40/71.84 s
+  baro: P=1015.30 hPa T=24.00 C h=53.82 m (p0=1021.81 hPa)
+  acel: 0.892, 0.457, 0.088 g |a|=1.006 g  giro: 174.3, 110.1, -14.8 dps
+  mag: 4915.0, 0.3, 189.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 35 ms
+  radio: ok [DEVKIT fcnt=2415] tx=2415 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=606 bmp_falhas=0
+t=605.095s seq=15116 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 51.40/71.84 s
+  baro: P=1015.93 hPa T=24.00 C h=48.60 m (p0=1021.81 hPa)
+  acel: 0.966, 0.478, 0.070 g |a|=1.080 g  giro: 37.9, -33.1, 28.7 dps
+  mag: 4915.0, 0.3, 192.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 34 ms
+  radio: ok [DEVKIT fcnt=2419] tx=2419 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=606 bmp_falhas=0
+t=606.095s seq=15141 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 52.40/71.84 s
+  baro: P=1016.51 hPa T=24.00 C h=43.83 m (p0=1021.81 hPa)
+  acel: 1.012, 0.473, 0.114 g |a|=1.122 g  giro: 134.8, 43.9, -139.9 dps
+  mag: 4915.0, 0.3, 196.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 33 ms
+  radio: ok [DEVKIT fcnt=2423] tx=2423 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=608 bmp_falhas=0
+t=607.095s seq=15166 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 53.40/71.84 s
+  baro: P=1017.14 hPa T=24.00 C h=38.56 m (p0=1021.81 hPa)
+  acel: 1.117, 0.312, 0.137 g |a|=1.167 g  giro: 214.3, -33.4, -80.1 dps
+  mag: 4915.0, 0.3, 200.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 31 ms
+  radio: ok [DEVKIT fcnt=2427] tx=2427 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=608 bmp_falhas=0
+t=608.095s seq=15191 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 54.40/71.84 s
+  baro: P=1017.77 hPa T=24.04 C h=33.35 m (p0=1021.81 hPa)
+  acel: 0.963, 0.331, 0.000 g |a|=1.018 g  giro: 525.8, 22.7, 7.1 dps
+  mag: 4915.0, 0.3, 204.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 32 ms
+  radio: ok [DEVKIT fcnt=2431] tx=2431 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=610 bmp_falhas=0
+t=609.095s seq=15216 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 55.40/71.84 s
+  baro: P=1018.44 hPa T=24.00 C h=27.79 m (p0=1021.81 hPa)
+  acel: 1.152, 0.354, 0.156 g |a|=1.215 g  giro: 61.9, -32.8, -37.0 dps
+  mag: 4915.0, 0.3, 207.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 32 ms
+  radio: ok [DEVKIT fcnt=2435] tx=2435 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=610 bmp_falhas=0
+t=610.095s seq=15241 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 56.40/71.84 s
+  baro: P=1019.11 hPa T=23.99 C h=22.25 m (p0=1021.81 hPa)
+  acel: 0.833, 0.333, 0.080 g |a|=0.900 g  giro: 199.6, 52.7, -77.9 dps
+  mag: 4915.0, 0.3, 211.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 33 ms
+  radio: ok [DEVKIT fcnt=2439] tx=2439 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=612 bmp_falhas=0
+t=611.095s seq=15266 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 57.40/71.84 s
+  baro: P=1019.59 hPa T=24.00 C h=18.32 m (p0=1021.81 hPa)
+  acel: 0.921, 0.493, 0.101 g |a|=1.049 g  giro: 164.8, 78.5, 5.5 dps
+  mag: 4915.0, 0.3, 215.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 31 ms
+  radio: ok [DEVKIT fcnt=2443] tx=2443 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=612 bmp_falhas=0
+t=612.095s seq=15291 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 58.40/71.84 s
+  baro: P=1020.09 hPa T=24.00 C h=14.18 m (p0=1021.81 hPa)
+  acel: 0.921, 0.493, 0.101 g |a|=1.049 g  giro: 164.8, 78.5, 5.5 dps
+  mag: 4915.0, 0.3, 219.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 31 ms
+  radio: ok [DEVKIT fcnt=2447] tx=2447 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=614 bmp_falhas=0
+t=613.095s seq=15316 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 59.40/71.84 s
+  baro: P=1020.59 hPa T=24.03 C h=10.04 m (p0=1021.81 hPa)
+  acel: 0.921, 0.493, 0.101 g |a|=1.049 g  giro: 164.8, 78.5, 5.5 dps
+  mag: 4915.0, 0.3, 222.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 29 ms
+  radio: ok [DEVKIT fcnt=2451] tx=2451 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=614 bmp_falhas=0
+t=614.095s seq=15341 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 60.40/71.84 s
+  baro: P=1021.09 hPa T=24.00 C h=5.89 m (p0=1021.81 hPa)
+  acel: 0.921, 0.493, 0.101 g |a|=1.049 g  giro: 164.8, 78.5, 5.5 dps
+  mag: 4915.0, 0.3, 226.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 29 ms
+  radio: ok [DEVKIT fcnt=2455] tx=2455 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=616 bmp_falhas=0
+t=615.095s seq=15366 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 61.40/71.84 s
+  baro: P=1021.59 hPa T=23.97 C h=1.75 m (p0=1021.81 hPa)
+  acel: 0.921, 0.493, 0.101 g |a|=1.049 g  giro: 164.8, 78.5, 5.5 dps
+  mag: 4915.0, 0.3, 230.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 29 ms
+  radio: ok [DEVKIT fcnt=2459] tx=2459 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=616 bmp_falhas=0
+t=616.095s seq=15391 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 62.40/71.84 s
+  baro: P=1021.81 hPa T=24.00 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 234.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 27 ms
+  radio: ok [DEVKIT fcnt=2463] tx=2463 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=618 bmp_falhas=0
+t=617.095s seq=15416 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 63.40/71.84 s
+  baro: P=1021.81 hPa T=23.98 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 237.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 28 ms
+  radio: ok [DEVKIT fcnt=2467] tx=2467 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=618 bmp_falhas=0
+t=618.095s seq=15441 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 64.40/71.84 s
+  baro: P=1021.81 hPa T=24.00 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 241.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 27 ms
+  radio: ok [DEVKIT fcnt=2471] tx=2471 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=620 bmp_falhas=0
+t=619.095s seq=15466 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 65.40/71.84 s
+  baro: P=1021.81 hPa T=23.96 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 245.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 25 ms
+  radio: ok [DEVKIT fcnt=2475] tx=2475 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=620 bmp_falhas=0
+t=620.095s seq=15491 DESCIDA [BARO IMU mag- gnss-] flags=0x0E  SIM voo 3056 66.40/71.84 s
+  baro: P=1021.81 hPa T=23.94 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 249.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 28 ms
+  radio: ok [DEVKIT fcnt=2479] tx=2479 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=622 bmp_falhas=0
+t=621.095s seq=15516 POUSADO [BARO IMU mag- gnss-] flags=0x0F  SIM voo 3056 67.40/71.84 s
+  baro: P=1021.81 hPa T=24.05 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 252.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 26 ms
+  radio: ok [DEVKIT fcnt=2483] tx=2483 tempo_no_ar=72 ms reinicios=0 | i2c_erros=0 nacks=622 bmp_falhas=0
+t=622.095s seq=15541 POUSADO [BARO IMU mag- gnss-] flags=0x0F  SIM voo 3056 68.40/71.84 s
+  baro: P=1021.81 hPa T=23.95 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 256.5 uT
+  gnss: fix=0 sats=0 ultima GGA ha 26 ms
+  radio: ok [DEVKIT fcnt=2487] tx=2487 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=624 bmp_falhas=0
+t=623.095s seq=15566 POUSADO [BARO IMU mag- gnss-] flags=0x0F  SIM voo 3056 69.40/71.84 s
+  baro: P=1021.81 hPa T=23.96 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 260.2 uT
+  gnss: fix=0 sats=0 ultima GGA ha 30 ms
+  radio: ok [DEVKIT fcnt=2491] tx=2491 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=624 bmp_falhas=0
+t=624.095s seq=15591 POUSADO [BARO IMU mag- gnss-] flags=0x0F  SIM voo 3056 70.40/71.84 s
+  baro: P=1021.81 hPa T=23.96 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 264.0 uT
+  gnss: fix=0 sats=0 ultima GGA ha 29 ms
+  radio: ok [DEVKIT fcnt=2495] tx=2495 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=626 bmp_falhas=0
+t=625.095s seq=15616 POUSADO [BARO IMU mag- gnss-] flags=0x0F  SIM voo 3056 71.40/71.84 s
+  baro: P=1021.81 hPa T=23.95 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 267.7 uT
+  gnss: fix=0 sats=0 ultima GGA ha 29 ms
+  radio: ok [DEVKIT fcnt=2499] tx=2499 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=626 bmp_falhas=0
+t=626.095s seq=15641 POUSADO [BARO IMU mag- gnss-] flags=0x0F  SIM voo 3056 71.84/71.84 s (fim: parado no chao; sim 0 volta aos sensores)
+  baro: P=1021.81 hPa T=23.99 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 269.4 uT
+  gnss: fix=0 sats=0 ultima GGA ha 24 ms
+  radio: ok [DEVKIT fcnt=2503] tx=2503 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=628 bmp_falhas=0
+t=627.095s seq=15666 POUSADO [BARO IMU mag- gnss-] flags=0x0F  SIM voo 3056 71.84/71.84 s (fim: parado no chao; sim 0 volta aos sensores)
+  baro: P=1021.81 hPa T=23.96 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 269.4 uT
+  gnss: fix=0 sats=0 ultima GGA ha 25 ms
+  radio: ok [DEVKIT fcnt=2507] tx=2507 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=628 bmp_falhas=0
+t=628.095s seq=15691 POUSADO [BARO IMU mag- gnss-] flags=0x0F  SIM voo 3056 71.84/71.84 s (fim: parado no chao; sim 0 volta aos sensores)
+  baro: P=1021.81 hPa T=23.96 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 269.4 uT
+  gnss: fix=0 sats=0 ultima GGA ha 25 ms
+  radio: ok [DEVKIT fcnt=2511] tx=2511 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=630 bmp_falhas=0
+t=629.095s seq=15716 POUSADO [BARO IMU mag- gnss-] flags=0x0F  SIM voo 3056 71.84/71.84 s (fim: parado no chao; sim 0 volta aos sensores)
+  baro: P=1021.81 hPa T=23.96 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 269.4 uT
+  gnss: fix=0 sats=0 ultima GGA ha 29 ms
+  radio: ok [DEVKIT fcnt=2515] tx=2515 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=630 bmp_falhas=0
+t=630.095s seq=15741 POUSADO [BARO IMU mag- gnss-] flags=0x0F  SIM voo 3056 71.84/71.84 s (fim: parado no chao; sim 0 volta aos sensores)
+  baro: P=1021.81 hPa T=23.95 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 269.4 uT
+  gnss: fix=0 sats=0 ultima GGA ha 29 ms
+  radio: ok [DEVKIT fcnt=2519] tx=2519 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=632 bmp_falhas=0
+t=631.095s seq=15766 POUSADO [BARO IMU mag- gnss-] flags=0x0F  SIM voo 3056 71.84/71.84 s (fim: parado no chao; sim 0 volta aos sensores)
+  baro: P=1021.81 hPa T=23.99 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 269.4 uT
+  gnss: fix=0 sats=0 ultima GGA ha 27 ms
+  radio: ok [DEVKIT fcnt=2523] tx=2523 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=632 bmp_falhas=0
+t=632.095s seq=15791 POUSADO [BARO IMU mag- gnss-] flags=0x0F  SIM voo 3056 71.84/71.84 s (fim: parado no chao; sim 0 volta aos sensores)
+  baro: P=1021.81 hPa T=23.96 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 269.4 uT
+  gnss: fix=0 sats=0 ultima GGA ha 27 ms
+  radio: ok [DEVKIT fcnt=2527] tx=2527 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=634 bmp_falhas=0
+t=633.095s seq=15816 POUSADO [BARO IMU mag- gnss-] flags=0x0F  SIM voo 3056 71.84/71.84 s (fim: parado no chao; sim 0 volta aos sensores)
+  baro: P=1021.81 hPa T=23.96 C h=0.00 m (p0=1021.81 hPa)
+  acel: -0.810, -0.485, -0.145 g |a|=0.955 g  giro: 0.0, 0.0, 0.0 dps
+  mag: 4915.0, 0.3, 269.4 uT
+  gnss: fix=0 sats=0 ultima GGA ha 29 ms
+  radio: ok [DEVKIT fcnt=2531] tx=2531 tempo_no_ar=129 ms reinicios=0 | i2c_erros=0 nacks=634 bmp_falhas=0
+

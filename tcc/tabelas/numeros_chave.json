@@ -1,0 +1,32 @@
+{
+  "distancias_ensaiadas_m": [
+    1.0
+  ],
+  "tabela3": [
+    {
+      "d": 1.0,
+      "reps": 3,
+      "nenv": 600,
+      "nrec": 598,
+      "err": 1,
+      "tr": 99.66666666666667,
+      "tr_min": 99.0,
+      "tr_max": 100.0,
+      "rssi": -29.8,
+      "snr": 6.7,
+      "obs": "bancada: mesma mesa, ~1 m, sem obstaculos, ambiente interno"
+    }
+  ],
+  "taxa_tx": {
+    "taxa_pacotes_por_s": 9.2586,
+    "pacotes": 537,
+    "segundos_mcu": 58,
+    "data": "2026-11-26T01:13:02",
+    "sf": 7,
+    "freq_hz": 915200000,
+    "obs": "relÃ³gio do STM32 (HSE 25 MHz)"
+  },
+  "tempo_no_ar_medido_ms": 108.08040201005025,
+  "tempo_no_ar_calculado_sf7_ms": 107.776,
+  "log_amostras": 199
+}

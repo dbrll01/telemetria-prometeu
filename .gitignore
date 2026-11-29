@@ -1,0 +1,6 @@
+# gerados por make / make deps
+firmware_telemetria/build/
+firmware_telemetria/build_hid/
+firmware_telemetria/vendor/
+__pycache__/
+*.pyc

@@ -1,0 +1,37 @@
+Comment,Designator,Footprint,LCSC Part #,Qtd,Observação
+STM32F401CEU6,U1,QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm,C161736,1,
+ICM-20948,U2,InvenSense_QFN-24_3x3mm_P0.4mm,C726001,1,
+BMP388,U3,Bosch_LGA-10_2x2mm_P0.5mm_BMP388,C779278,1,
+TMP117AIDRVR,U4,WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm,C699536,1,
+XC6206P182MR,U10,SOT-23,C21659,1,
+BSS138,"Q1,Q2",SOT-23,C78284,2,
+W25Q64JVSSIQ,U5,SOIC-8_5.23x5.23mm_P1.27mm,C179171,1,
+RFM95W-915S2,U8,HOPERF_RFM9XW_SMD,C6760738,1,soldar à mão (pode pedir sem montagem)
+U.FL LoRa,J3,U.FL_Hirose_U.FL-R-SMT-1_Vertical,C88373,1,
+NEO-M8N-0,U7,ublox_NEO,C6330769,1,soldar à mão (pode pedir sem montagem)
+U.FL GNSS,J4,U.FL_Hirose_U.FL-R-SMT-1_Vertical,C88373,1,
+10R,R11,R_0402_1005Metric,C25077,1,conferir código no BOM Tool
+27nH,L2,L_0402_1005Metric,,1,escolher equivalente no BOM Tool
+USB-C,J1,USB_C_Receptacle_HRO_TYPE-C-31-M-12,C165948,1,
+USBLC6-2SC6,U9,SOT-23-6,C7519,1,
+5.1k,"R1,R2",R_0402_1005Metric,C25905,2,conferir código no BOM Tool
+B5819W,"D1,D2",D_SOD-123,C8598,2,conferir código no BOM Tool
+BAT LiPo 1S,J2,JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal,C295747,1,
+TPS63020DSJR,U6,DFN-14-1EP_3x4mm_P0.5mm_EP1.7x3.3mm,C15483,1,
+1.5uH,L1,L_Sunlord_SWPA4030S,C42100,1,
+10uF,"C1,C2,C24,C26,C30",C_0603_1608Metric,C19702,5,conferir código no BOM Tool
+100nF,"C3,C7,C8,C9,C10,C13,C15,C18,C19,C20,C21,C22,C23,C25,C27",C_0402_1005Metric,C1525,15,conferir código no BOM Tool
+22uF,"C4,C5,C6",C_0805_2012Metric,C45783,3,conferir código no BOM Tool
+1M,R8,R_0402_1005Metric,C26083,1,conferir código no BOM Tool
+180k,R9,R_0402_1005Metric,C25819,1,conferir código no BOM Tool
+4.7uF,"C11,C14",C_0603_1608Metric,C19666,2,conferir código no BOM Tool
+1uF,"C12,C28,C29",C_0402_1005Metric,C52923,3,conferir código no BOM Tool
+Ferrite 600R,FB1,L_0402_1005Metric,C76893,1,conferir código no BOM Tool
+25MHz,Y1,Crystal_SMD_3225-4Pin_3.2x2.5mm,C9006,1,
+15pF,"C16,C17",C_0402_1005Metric,C1548,2,conferir código no BOM Tool
+10k,"R3,R6,R7",R_0402_1005Metric,C25744,3,conferir código no BOM Tool
+BOOT0,SW1,SW_Push_1P1T_XKB_TS-1187A,C318884,1,
+LED verde,D3,LED_0603_1608Metric,C72043,1,conferir código no BOM Tool
+1k,R10,R_0402_1005Metric,C11702,1,conferir código no BOM Tool
+SWD,J5,PinHeader_1x05_P1.27mm_Vertical,,1,soldar à mão (pode pedir sem montagem); escolher equivalente no BOM Tool
+4.7k,"R4,R5",R_0402_1005Metric,C25900,2,conferir código no BOM Tool
