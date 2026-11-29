@@ -14,7 +14,7 @@ AUTOR, INICIAIS = "Daniel Brasileiro de Jesus", "DBJ"
 
 # (início do parágrafo no v3, comentário do orientador, resposta)
 COMENTARIOS = [
-    ("NOME DO MEMBRO 2", "Lembrar de atualizar",
+    ("GUSTAVO BILOBRAN NEVES", "Lembrar de atualizar",
      "{membro2}"),
     ("Este trabalho apresenta o projeto", "Verificar se a fonte do resumo é mesmo Arial",
      "Verificado: Arial 12, justificado, sem recuo e com espaçamento simples, como pede o item 1.1 b do template. "
@@ -92,7 +92,7 @@ def respostas(texto_doc):
     tem = lambda s: s in texto_doc
     return {
         "membro2": PENDENTE + " Nome do segundo membro da banca." if tem("NOME DO MEMBRO 2")
-        else "Resolvido: nome do segundo membro da banca incluído.",
+        else "Resolvido: segundo membro da banca incluído (Gustavo Bilobran Neves).",
         "repositorio": "Resolvido: o repositório com os arquivos do KiCad, o firmware e os dados dos ensaios é citado na "
                        "metodologia (Brasileiro, 2026) e nas referências; o repositório é público, com as coordenadas "
                        "GPS dos ensaios deslocadas para um referencial fictício que preserva as distâncias." + (

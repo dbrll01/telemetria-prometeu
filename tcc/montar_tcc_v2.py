@@ -604,6 +604,8 @@ def substituir(velho, novo, obrigatorio=True):
     return n
 
 
+# capa: segundo membro da banca
+substituir("NOME DO MEMBRO 2", "GUSTAVO BILOBRAN NEVES")
 # vírgula entre sujeito e verbo; "trocam" contradiz enlace unidirecional
 substituir("competições estudantis, reúnem", "competições estudantis reúnem")
 substituir("transmissor e receptor trocam pacotes diretamente", "o transmissor envia os pacotes diretamente ao receptor")
