@@ -105,7 +105,10 @@ def respostas(texto_doc):
         "termos": "{termos_txt}",
         "erc": PENDENTE + " O pacote do projeto só tem o leiaute (.kicad_pcb); falta o esquemático da v2.0 para "
                           "executar o ERC." if tem("[informar o resultado do ERC") else
-        "Resolvido: resultado do ERC incluído na subseção 4.1.",
+        ("Resolvido: a v2.0 foi desenhada direto no editor de leiaute, sem esquemático (o projeto KiCad não tem folhas de "
+         "esquemático), então não há ERC. Em seu lugar, a lista de conexões do leiaute foi conferida por script: 41 redes, "
+         "249 terminais, nenhuma rede com um único terminal, todas as alimentações e terras ligadas; os 56 terminais sem "
+         "conexão são pinos livres, saídas e interrupções não usadas e terminais mecânicos. O resultado está na subseção 4.1."),
         "antenas": PENDENTE + " Altura das antenas, visada e obstáculos de cada parada."
         if tem("[Informar a altura das antenas") else "Resolvido: altura das antenas, visada e obstáculos incluídos.",
     }

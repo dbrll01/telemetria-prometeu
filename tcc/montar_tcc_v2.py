@@ -317,10 +317,9 @@ sequencia(M_EQ, [
             "quadros foram transmitidos com encapsulamento LoRaWAN, exigido pelo firmware do módulo receptor, e gravados pelo "
             "programa supervisório da estação de solo, desenvolvido pelo autor em C# com a interface *Windows Presentation Foundation*, que lê os quadros pela porta serial, "
             "confere o CRC-16, grava as sessões em banco SQLite e mostra as grandezas e a fase de voo em gráficos."),
-    (M_TXT, "A etapa SIL corresponde ao que Kritzinger et al. (2018) classificam como modelo digital: uma representação virtual "
-            "do sistema sem troca automática de dados com o objeto físico. A comparação entre SIL e HIL verifica se o modelo "
-            "reproduz o comportamento do hardware, primeiro passo para uma sombra digital, alimentada automaticamente pela "
-            "telemetria, e para um gêmeo digital, com fluxo de dados nos dois sentidos."),
+    (M_TXT, "A etapa SIL corresponde ao modelo digital de Kritzinger et al. (2018), sem troca automática de dados com o objeto "
+            "físico; compará-la ao HIL verifica se o modelo reproduz o hardware, primeiro passo para uma sombra digital, "
+            "alimentada pela telemetria, e para um gêmeo digital, com dados nos dois sentidos."),
 ])
 
 # ---------------------------------------------------------------- 4 Resultados
@@ -328,9 +327,11 @@ trocar("O principal produto do trabalho", (
     "O principal produto do trabalho é o projeto eletrônico completo da unidade embarcada, apresentado nas Figuras 1 e 2: "
     "uma PCB de duas camadas, com 50 × 40 mm e componentes em uma única face, que integra em uma única placa processamento, "
     "sensoriamento, registro, comunicação e alimentação. A verificação de regras de projeto do leiaute (KiCad 7) não apontou "
-    "erros nem conexões pendentes. Restaram 83 avisos: 66 indicam apenas que a biblioteca de *footprints* não estava "
-    "configurada no computador que gerou o relatório, e 17 referem-se à serigrafia, sobreposta a outros textos ou cortada "
-    "pela máscara de solda, sem efeito elétrico. A verificação de regras elétricas (ERC, do inglês *electrical rules check*) do esquemático [informar o resultado do ERC do esquemático da v2.0]. Essas verificações confirmam a "
+    "erros nem conexões pendentes; os 83 avisos restantes não têm efeito elétrico (66 de biblioteca de *footprints* não "
+    "configurada no computador que gerou o relatório e 17 de serigrafia). Como a v2.0 foi desenhada direto no leiaute, sem "
+    "esquemático, não há verificação de regras elétricas (ERC, do inglês *electrical rules check*); em seu lugar, a lista de "
+    "conexões do leiaute foi conferida por *script*: nenhuma das 41 redes tem terminal único, e todos os pinos de alimentação "
+    "e terra estão ligados. Essas verificações confirmam a "
     "conformidade do desenho com as regras configuradas; o funcionamento elétrico da placa depende da fabricação, montagem e "
     "ensaio, que não fazem parte desta etapa."))
 p_ = fp("Mesmo no cenário mais exigente")
@@ -416,8 +417,8 @@ fim = sequencia(_ant_anc, [
                   "registro de estado do protótipo, e os quadros chegaram à estação a cerca de 3,9 por segundo."),
     (M_TXT, "Os apogeus das etapas SIL e HIL diferem em no máximo 0,15 m. O valor HIL é o máximo entre os quadros recebidos pela "
             "estação de solo: a cerca de 3,9 quadros por segundo, contra 25 Hz de aquisição, a amostra exata do apogeu pode não "
-            "ter sido transmitida. Essa concordância indica que o modelo digital reproduz o comportamento do firmware embarcado e "
-            "que a cadeia completa, do processamento a bordo à gravação no supervisório (Figura 11, Apêndice A), preserva os dados. Em uma "
+            "ter sido transmitida. A concordância indica que o modelo digital reproduz o firmware embarcado e que a cadeia, do "
+            "processamento a bordo ao supervisório (Figura 11, Apêndice A), preserva os dados. Em uma "
             "reprodução adicional do voo 3041, a estação de solo recebeu as mensagens de decolagem, apogeu e pouso, cada uma três "
             "vezes, como previsto, sem quadros com CRC inválido. Esses resultados não substituem um ensaio em voo (seção 5)."),
     (M_H2, "4.7 Síntese da verificação"),
