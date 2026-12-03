@@ -609,6 +609,9 @@ def substituir(velho, novo, obrigatorio=True):
 # capa: membros da banca (o primeiro foi escrito pelo orientador no arquivo comentado)
 substituir("NOME DO MEMBRO 1", "RONALDO MENDES EVARISTO")
 substituir("NOME DO MEMBRO 2", "GUSTAVO BILOBRAN NEVES")
+for _nome in ("RONALDO MENDES EVARISTO", "GUSTAVO BILOBRAN NEVES"):   # tira o amarelo de "a preencher"
+    for _r in fp(_nome).runs:
+        _r.font.highlight_color = None
 # vírgula entre sujeito e verbo; "trocam" contradiz enlace unidirecional
 substituir("competições estudantis, reúnem", "competições estudantis reúnem")
 substituir("transmissor e receptor trocam pacotes diretamente", "o transmissor envia os pacotes diretamente ao receptor")
