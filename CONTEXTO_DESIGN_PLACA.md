@@ -18,7 +18,7 @@ RoboCore IoT DevKit, ligado a um supervisório em C#/WPF.
 | Histórico | a versão anterior tinha 4 camadas e 35 × 45 mm; o TCC trata a redução como otimização de engenharia (custo e montagem) |
 | DRC (KiCad 7, 25/11) | 0 erros, 0 pads sem conexão; 83 avisos (66 de biblioteca de footprints não configurada, 17 de serigrafia) |
 | ERC | **sem relatório**; o pacote só tem o `.kicad_pcb`, falta o `.kicad_sch` |
-| Arquivos | `PCB_TELEMETRY_v2.0_Prometeu/` → `kicad/`, `fab/` (Gerber, BOM, CPL, DRC), `topo.png`, `baixo.png`, `telemetria_3D.glb`, datasheet `TLM-1_Datasheet_v0.2_EN-PT.pdf` |
+| Arquivos | `PCB_TELEMETRY_v2.0_Prometeu/` → `kicad/`, `fab/` (Gerber, BOM, CPL, DRC), `topo.png`, `baixo.png`, `telemetria_3D.glb`, datasheet `TLM-1_Datasheet_v1.0_EN-PT.pdf` |
 | Soldar à mão | U7 (NEO-M8N), U8 (RFM95W) e J5 (SWD) |
 
 ### Componentes principais (BOM)

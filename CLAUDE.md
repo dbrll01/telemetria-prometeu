@@ -25,7 +25,7 @@ telemetria-prometeu/
 └── PCB_TELEMETRY_v2.0_Prometeu/
     ├── kicad/telemetria.kicad_pcb    (KiCad 7)
     ├── fab/ (Gerbers JLC, BOM_JLCPCB.csv, CPL_JLCPCB.csv, DRC.txt)
-    ├── TLM-1_Datasheet_v0.2_EN-PT.pdf
+    ├── TLM-1_Datasheet_v1.0_EN-PT.pdf
     └── telemetria_3D.glb
 ```
 
