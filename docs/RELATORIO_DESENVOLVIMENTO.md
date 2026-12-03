@@ -47,7 +47,7 @@ religadas.
 | Item | Arquivo | Descrição |
 |---|---|---|
 | Log USB CDC | `src/usb_cdc.c`, `main.c` | Porta COM sem driver (0483:5740). Cabeçalho de boot, status a cada 1 s, comandos `scan`, `pinos`, `boot`, `reset`. Sem terminal, nada é enviado e nada bloqueia. |
-| Bug de I²C | `src/i2c.c` | Um NACK (ICM-20948 ausente) disparava a reinicialização do barramento, e o I2C1 ficava com BUSY permanente e SCL preso em 0 em modo AF, mesmo com o periférico em reset (como entrada o pino lia 1). Errata do filtro analógico do STM32F4. Correção: NACK só gera STOP; recuperação completa só em timeout, ARLO ou BERR; filtro analógico desligado (`FLTR.ANOFF`, DNF = 2). Depois disso, 0 erros em cerca de 47 min. |
+| Bug de I²C | `src/i2c.c` | Um NACK (ICM-20948 sem responder) disparava a reinicialização do barramento, e o I2C1 ficava com BUSY permanente e SCL preso em 0 em modo AF, mesmo com o periférico em reset (como entrada o pino lia 1). Errata do filtro analógico do STM32F4. Correção: NACK só gera STOP; recuperação completa só em timeout, ARLO ou BERR; filtro analógico desligado (`FLTR.ANOFF`, DNF = 2). Depois disso, 0 erros em cerca de 47 min. |
 | Diagnóstico de I²C | `src/i2c.c`, `main.c` | Histórico dos 4 últimos erros (linha, endereço, SR1/SR2, nível de SCL/SDA), contagem de NACKs. |
 | Versão do rádio | `src/sx1276.c` | `sx1276_version()` para o log. |
 | Saída binária pela USB | `src/main.c`, `src/usb_cdc.c` | Comando `bin`: cada quadro de 57 B (o mesmo do rádio) sai pela USB a 25 Hz; `txt` ou fechar a porta volta ao texto. Validado: 76 quadros em 3 s, 0 bytes descartados, 0 saltos de seq. Usado pela aba Voo do supervisório. |
@@ -61,7 +61,7 @@ Parâmetros de rádio, quadro de 57 bytes e watchdog **não** foram alterados.
 | Clock | HSE 25 MHz ok, 96 MHz |
 | SX1276 | RegVersion 0x12; tempo no ar 108 ms; 9,2586 pacotes/s; 0 reinicializações em ~47 min (>26 mil quadros) |
 | BMP280 | 932,76 hPa, 25,6 °C; desvio-padrão da altitude 0,31 m; deriva de ~4 m em 45 min por variação da pressão atmosférica |
-| NEO-6M | GGA a 5 Hz (configuração UBX aceita); sem fix em ambiente interno |
+| NEO-6M | GGA a 5 Hz (configuração UBX aceita); sem fix em ambiente interno; a céu aberto, solução com 4 a 8 satélites na caminhada de 28,5 min |
 | ICM-20948 | sem resposta na varredura I²C (0x68/0x69) |
 | I²C | 0 erros de barramento após a correção |
 
@@ -85,13 +85,14 @@ Procedimento e script: `estacao_solo_robocore/LEIAME.md` e `monitor.ps1` (modos 
 
 | Condição | Enviados | Recebidos | TR | RSSI médio | SNR médio | CRC inválido |
 |---|---|---|---|---|---|---|
-| 1 m, bancada, 3 × 200 | 600 | 598 | 99,7 % | −29,8 dBm | 26,8 dB | 1 |
+| 1 m, bancada, 3 × 200 | 600 | 598 | 99,7 % | −29,8 dBm | 6,7 dB | 1 |
 
-Ensaio de campo por distância: pendente.
+O módulo informa a SNR em quartos de dB (valor bruto médio de 26,8); a tabela já traz o valor convertido.
+
+Ensaio de campo (26/11, de carro, área urbana, sem visada): último pacote a 583 m; TR de 73,2 % a 257 m, 99,5 % a 297 m,
+97,5 % a 414 m e 79,4 % a 563 m. Ver `estacao_solo_robocore/ensaios/alcance_20261126_145747_paradas.md`.
 
 ## 8. Conteúdo para o TCC
 
 `tcc/gerar_resultados.py` gera, a partir dos registros, as tabelas (`tcc/tabelas/`) e as figuras
-(`tcc/figuras/`, 300 dpi). Os textos sugeridos para cada lacuna do TCC estão no documento
-"TCC Telemetria LoRa — conteúdo para as lacunas" (claude.ai), que também aponta as inconsistências entre o
-texto e a placa v2.0 (duas camadas, 50 × 40 mm, contra quatro camadas e 35 × 45 mm no texto).
+(`tcc/figuras/`, 300 dpi). O artigo é montado por `tcc/montar_tcc_v2.py` (saída: v3).

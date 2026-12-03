@@ -2,7 +2,7 @@
 
 Este arquivo resume tudo o que foi feito e medido com o protótipo de bancada até 26/11/2026. Ele foi escrito para ser
 colado numa conversa sobre a PCB, por isso destaca o que afeta o leiaute, o BOM e a montagem.
-Repositório: `github.com/dbrll01/telemetria-prometeu` (privado). TCC: Daniel Brasileiro de Jesus, Eng. Elétrica,
+Repositório: `github.com/dbrll01/telemetria-prometeu`. TCC: Daniel Brasileiro de Jesus, Eng. Elétrica,
 IFPR Telêmaco Borba. Orientador: Andre Vitor Dobrychtop. Coorientador: Celso Villela Batista Junior.
 
 ## 1. O sistema em uma frase
@@ -17,7 +17,7 @@ RoboCore IoT DevKit, ligado a um supervisório em C#/WPF.
 | Face dos componentes | **todos os 66 na face superior** (montagem SMT em uma etapa) |
 | Histórico | a versão anterior tinha 4 camadas e 35 × 45 mm; o TCC trata a redução como otimização de engenharia (custo e montagem) |
 | DRC (KiCad 7, 25/11) | 0 erros, 0 pads sem conexão; 83 avisos (66 de biblioteca de footprints não configurada, 17 de serigrafia) |
-| ERC | **sem relatório**; o pacote só tem o `.kicad_pcb`, falta o `.kicad_sch` |
+| ERC | não se aplica: a v2.0 foi desenhada direto no leiaute, sem esquemático. As 41 redes foram conferidas por script (`fab/CONFERENCIA_NETLIST.md`) |
 | Arquivos | `PCB_TELEMETRY_v2.0_Prometeu/` → `kicad/`, `fab/` (Gerber, BOM, CPL, DRC), `topo.png`, `baixo.png`, `telemetria_3D.glb`, datasheet `TLM-1_Datasheet_v1.0_EN-PT.pdf` |
 | Soldar à mão | U7 (NEO-M8N), U8 (RFM95W) e J5 (SWD) |
 
@@ -45,15 +45,15 @@ Protótipo: WeAct Black Pill STM32F411CEU6, BMP280, NEO-6M, módulo SX1276 (XL12
 
 | Requisito do TCC (Quadro 2) | Situação | Evidência |
 |---|---|---|
-| RQ1 IMU de 9 eixos | **não ensaiado com sensor real** | só com dados de voo injetados (HIL) |
+| RQ1 IMU de 9 eixos | **parcial**: não ensaiado com sensor real | só com dados de voo injetados (HIL) |
 | RQ2 altitude relativa | verificado no protótipo (BMP280) | ruído de 0,31 m em repouso; deriva de ~4 m em 45 min; apogeu a < 0,5 m em 3 voos HIL |
 | RQ3 temperatura interna (TMP117) | **não ensaiado** | o protótipo usa a temperatura do BMP280 |
-| RQ4 posição e distância (GNSS) | verificado com NEO-6M | fix com 4 a 10 satélites; caminhada e rota de carro gravadas; comando `rampa` fixa o ponto de lançamento |
-| RQ5 MCU | verificado | firmware bare-metal a 96 MHz, 25 Hz, watchdog, registradores de backup |
+| RQ4 posição e distância (GNSS) | verificado com NEO-6M | solução com 4 a 8 satélites na caminhada de 28,5 min; caminhada e rota de carro gravadas; comando `rampa` fixa o ponto de lançamento |
+| RQ5 MCU | verificado | firmware bare-metal a 96 MHz, 25 Hz, registradores de backup; watchdog implementado, com ensaio pendente |
 | RQ6 registro em flash | **não ensaiado** | o protótipo não tem flash |
 | RQ7 enlace sem infraestrutura | verificado | bancada: TR de 99,7 % (598/600); campo: recepção até 583 m |
-| RQ8 bateria LiPo 1S / TPS63020 | **não ensaiado** | o protótipo foi alimentado por USB/powerbank |
-| RQ9 caber em fuselagem pequena | só por projeto | 50 × 40 mm; conferir com o diâmetro interno do foguete |
+| RQ8 bateria LiPo 1S / TPS63020 | **parcial** | autonomia calculada de 6,6 h (SF7, 5 pacotes/s), sem medição; o protótipo foi alimentado por USB/powerbank |
+| RQ9 caber em fuselagem pequena | verificado em projeto | 50 × 40 mm; conferir com o diâmetro interno do foguete |
 | Watchdog (travamento forçado) | **pendente** | — |
 
 ## 4. Resultados de rádio que importam para o leiaute de RF
@@ -67,7 +67,7 @@ Quadro de 57 B: 108 ms no ar (calculado 107,8 ms), 9,26 pacotes/s.
   - A partir de 150 m, o RSSI ficou entre −100 e −130 dBm, no limite da sensibilidade de SF7 (−123 dBm).
   - **O local e as antenas pesaram mais que a distância.**
 - Implicações para a placa:
-  - trilha de RF de 50 Ω (coplanar com GND) até o U.FL, curta e com vias de costura;
+  - na próxima revisão, trilha de RF de 50 Ω (coplanar com GND) até o U.FL, curta e com vias de costura; na v2.0 as duas trilhas têm 0,5 mm de largura;
   - afastar o U.FL de LoRa do de GNSS e do TPS63020/L1;
   - prever a posição da antena na fuselagem, vertical e longe de metal;
   - antena GNSS ativa só com R11 montado.
@@ -100,7 +100,7 @@ Quadro de 57 B: 108 ms no ar (calculado 107,8 ms), 9,26 pacotes/s.
 | Ensaio de alcance de carro (CSV bruto, banco SQLite, figuras) | `estacao_solo_robocore/ensaios/alcance_20261126_145747*`, `ensaios_alcance.db` |
 | Banco do supervisório (sessões reais e HIL) | `dados/supervisorio/telemetria.db` |
 | Tabelas e figuras do TCC | `tcc/tabelas/`, `tcc/figuras/` |
-| TCC v2 (artigo, 25 p. + apêndices) | `TCC_Telemetria_LoRa_Daniel_Brasileiro_v2.docx` / `.pdf` |
+| TCC v3 (artigo, 25 p. + apêndices) | `TCC_Telemetria_LoRa_Daniel_Brasileiro_v3.docx` / `.pdf` |
 | Relatório de desenvolvimento | `docs/RELATORIO_DESENVOLVIMENTO.md` |
 
 ## 8. Referências usadas (as que interessam ao projeto da placa)
@@ -120,8 +120,8 @@ Quadro de 57 B: 108 ms no ar (calculado 107,8 ms), 9,26 pacotes/s.
   https://www.altimetercloud.com/pt/rockets/30_payloader_ii/. Acesso em: 26 nov. 2026.
 
 ## 9. Perguntas em aberto para a conversa da placa
-1. Trocar o U1 do BOM para STM32F411CEU6 (e conferir o código LCSC).
-2. Exportar o esquemático (`.kicad_sch`), rodar o ERC e gerar a Figura 2a do TCC.
+1. Fazer o esquemático (`.kicad_sch`) e rodar o ERC antes da fabricação.
+2. Pull-ups de CS e medição da bateria (sugestões de `fab/CONFERENCIA_NETLIST.md`).
 3. Qual é o diâmetro interno da fuselagem? Os 50 × 40 mm cabem (RQ9)?
 4. Trilha de RF de 50 Ω, distância entre os U.FL e posição do conversor em relação aos rádios.
 5. Isolar o TX do GNSS no PA3 para o DFU de ROM funcionar, ou adotar só SWD.

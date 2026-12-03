@@ -35,14 +35,15 @@ Para voltar ao LoRaWAN: `AT+NJM 1` (OTAA) e `AT+ADR 1`.
 
 ## Resultado (2026-11-26, protótipo a ~1 m, bancada)
 - O módulo recebe **todos os quadros de 57 B** em 915,2 MHz / SF7 / BW125 / sync 0x12: os parâmetros do TCC conferem.
-- RSSI −28 dBm (−32 a −26), SNR 27,9 dB (25 a 35).
+- RSSI −28 dBm (−32 a −26), SNR 7,0 dB (6,3 a 8,8). O módulo informa a SNR em quartos de dB; aqui o valor já está convertido.
 - Recebe ~4,6 quadros/s de ~9,3 transmitidos: o módulo demora para reabrir a recepção depois de cada pacote
   (intervalo de 216 ms = 2 tempos no ar) e perde um a cada dois. **É limitação do módulo, não perda no enlace.**
 - **O conteúdo não é entregue**: o "P2P" do SMW-SX1276M0 é LoRaWAN (cabeçalho, DevAddr, AES, MIC). Ele lê o byte 0
   (0xA5) como "Confirmed Down" e os bytes 1–4 (`seq`) como endereço, e descarta com `ADDRESS_FAIL`.
 
-Conclusão: serve para validar o enlace físico (frequência, SF, sync word, tamanho, RSSI/SNR, alcance), mas **não como
-estação de solo**. Para decodificar o quadro e conferir o CRC-16 é preciso um receptor LoRa puro (SX1276/RFM95W por SPI).
+Conclusão: com LoRa puro, serve para validar o enlace físico (frequência, SF, sync word, tamanho, RSSI/SNR, alcance), mas
+**não entrega o conteúdo**. Como estação de solo, usa-se o modo DevKit (quadro encapsulado em LoRaWAN, ver
+`docs/PROXIMOS_PASSOS_MODO_DEVKIT.md`). Para decodificar o quadro em LoRa puro e conferir o CRC-16 é preciso outro receptor (SX1276/RFM95W por SPI).
 
 ## LoRa puro: modo de teste `AT+RXTT` (é o que o ensaio usa)
 O firmware do módulo tem um modo de teste de RF que recebe **LoRa puro, sem LoRaWAN**:
@@ -50,12 +51,12 @@ O firmware do módulo tem um modo de teste de RF que recebe **LoRa puro, sem LoR
 AT+RXTT 915200000 7 0     frequência, SF, BW (0 = 125 kHz); sync word = AT+P2PSW (18 = 0x12)
 AT+TSTP                   para o teste
 ```
-Cada pacote com CRC físico válido gera `[EVENT] RxDone size 57 rssi -29 snr 28`; com CRC inválido, `RXerror`.
+Cada pacote com CRC físico válido gera `[EVENT] RxDone size 57 rssi -29 snr 28` (SNR em quartos de dB: 28 = 7 dB); com CRC inválido, `RXerror`.
 Recebe **todos** os pacotes (~9,2/s), sem a perda de 1 em 2 do modo P2P. **Os bytes do quadro não são entregues**
 (`AT+RECVB` vem vazio): dá para medir taxa de recepção, RSSI e SNR, mas não decodificar `seq` nem o CRC-16 da aplicação.
 
 Ensaio de bancada (2026-11-26, ~1 m, 30 s): Nenv 259, Nrec 259, **TR 100 %**, 0 erros de CRC,
-RSSI −29,3 dBm (−33 a −27), SNR 27,7 dB (25 a 33).
+RSSI −29,3 dBm (−33 a −27), SNR 6,9 dB (6,3 a 8,3, convertida).
 
 ## Procedimento do ensaio de alcance (protocolo do TCC)
 

@@ -96,7 +96,8 @@ def respostas(texto_doc):
         else "Resolvido: membros da banca atualizados na capa (Ronaldo Mendes Evaristo e Gustavo Bilobran Neves).",
         "repositorio": "Resolvido: o repositório com os arquivos do KiCad, o firmware e os dados dos ensaios é citado na "
                        "metodologia (Brasileiro, 2026) e nas referências; o repositório é público, com as coordenadas "
-                       "GPS dos ensaios deslocadas para um referencial fictício que preserva as distâncias." + (
+                       "GPS dos ensaios deslocadas para um referencial fictício que preserva as distâncias. A v2.0 não tem esquemático: foi "
+                       "desenhada direto no leiaute, como agora dizem o objetivo (b) e as subseções 3.2 e 4.1." + (
                            "" if not tem("[informar o resultado do ERC") else
                            " O esquemático da v2.0 ainda precisa ser incluído no repositório."),
         "percurso": "Resolvido: a duração das paradas (65 s a 257 s) está na subseção 4.4. A subseção 4.4 explica que a "

@@ -416,9 +416,9 @@ fim = sequencia(_ant_anc, [
     (M_CAP_TAB, "Tabela 4 – Validação da detecção de fases com três registros de voo reais"),
     lambda a: tabela([["Voo", "Apogeu no registro (m)", "Apogeu SIL (m)", "Apogeu HIL (m)", "Decolagem (s)",
                        "Atraso do apogeu (s)", "Pouso (s)", "Quadros HIL recebidos"],
-                      ["3041", "139,7", "139,6", "139,45", "0,10", "1,6", "39,3", "310"],
-                      ["3056", "220,5", "220,2", "220,18", "0,11", "1,9", "57,0", "312"],
-                      ["3057", "246,3", "245,9", "245,89", "0,18", "1,6", "67,7", "357"]], a,
+                      ["3041", "139,7", "139,6", "139,45", "0,10", "1,6", "39,3", "294"],
+                      ["3056", "220,5", "220,2", "220,18", "0,11", "1,9", "57,0", "310"],
+                      ["3057", "246,3", "245,9", "245,89", "0,18", "1,6", "67,7", "355"]], a,
                      [1.4, 2.2, 1.9, 1.9, 2.0, 2.2, 1.8, 2.6], alinhar_esq=()),
     (M_FONTE_TAB, "Fonte: Elaborada pelo autor (2026), com dados de AltimeterCloud.com (Altimeter Cloud, [20--]). Tempos da etapa SIL, "
                   "contados a partir da ignição; na etapa HIL, as três fases ocorreram na mesma ordem, com a resolução de 1 s do "
@@ -614,6 +614,9 @@ def substituir(velho, novo, obrigatorio=True):
 
 
 # capa: membros da banca (o primeiro foi escrito pelo orientador no arquivo comentado)
+substituir("equivalente a cerca de ±0,66 m (Bosch Sensortec, 2018)",
+           "(Bosch Sensortec, 2018), equivalente, pela Equação (6), a cerca de ±0,67 m ao nível do mar")
+substituir("alcances de 0,5 a 1,5 km", "alcances de 0,5 a 1 km")
 substituir("cerca de 51,1 mA", "cerca de 47,5 mA")
 substituir("microcontrolador a 84 MHz", "microcontrolador a 96 MHz")
 substituir("STM32F401CEU6, 23,4 mA (STMicroelectronics, 2015)",

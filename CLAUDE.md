@@ -105,12 +105,12 @@ Obs.: a primeira combinação de cabo e porta USB-C testada não passava dados (
 Checklist de validação do protótipo (bancada, 2026-11-26):
 - [x] Compila sem avisos (`make` e `make LOADER=hid`)
 - [x] Grava pelo bootloader HID; LED pisca; log USB (COM3) funciona; comando `boot` regrava sem apertar KEY
-- [x] I²C: BMP280 em 0x76 responde · [ ] ICM-20948 **não está ligado** ao protótipo (varredura não acha 0x68/0x69)
+- [x] I²C: BMP280 em 0x76 responde · [ ] ICM-20948 (módulo GY-ICM20948V2 soldado no protótipo) **não respondeu** na varredura de 26/11 (0x68/0x69)
 - [x] Pressão coerente: ~933,2 hPa, 25 °C; altitude em repouso estável (ruído ~±0,1 m, offset ~0,3 m logo após o boot)
 - [ ] Altitude: variação ao levantar ~1 m
-- [ ] IMU: |a| ≈ 1 g parado (depende de ligar o ICM-20948)
-- [~] GNSS: GGA chegando a 5 Hz (configuração UBX ok); falta fix a céu aberto e FLG_GNSS_OK = 1
-- [~] Rádio: SX1276 ok (RegVersion 0x12), ~9 pacotes/s, **tempo no ar medido 108 ms** em SF7; falta receptor para conferir o CRC
+- [ ] IMU: |a| ≈ 1 g parado (depende de o ICM-20948 responder: conferir soldas de VCC, GND, SCL e SDA)
+- [x] GNSS: GGA a 5 Hz; solução com 4 a 8 satélites na caminhada de 28,5 min
+- [x] Rádio: SX1276 ok (RegVersion 0x12), 9,26 pacotes/s, **tempo no ar medido 108 ms** em SF7; 598 de 600 pacotes em bancada e recepção até 583 m em campo
 - [ ] Watchdog: um travamento forçado reinicia e a flag FLG_WDT_RESET aparece no quadro
 
 ### Bug de I²C corrigido na bancada
