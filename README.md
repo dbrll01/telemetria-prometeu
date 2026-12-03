@@ -15,5 +15,6 @@ Sistema de telemetria para foguetes experimentais com LoRa ponto a ponto (915,2 
 
 Documentos principais:
 - `TCC_Telemetria_LoRa_Daniel_Brasileiro_v3.docx` / `.pdf`: o artigo, versão revisada (25 páginas + apêndices); a v2 fica como histórico.
+- `MANUAL_Supervisorio.pdf`: manual de uso do supervisório (gerador em `docs/manual_supervisorio/`).
 - `CONTEXTO_DESIGN_PLACA.md`: contexto para a revisão da placa.
 - `CLAUDE.md`: guia de compilação, gravação e teste.
