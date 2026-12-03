@@ -128,8 +128,10 @@ def main(termos_txt=None):
     texto = "\n".join(p.text for p in paragrafos(d))
     resp = respostas(texto)
     resp["termos"] = termos_txt or (
-        PENDENTE + " O site do Altimeter Cloud bloqueia acesso automatizado; os termos de uso e o autor dos voos "
-                   "precisam ser conferidos no navegador. Os arquivos trazem só o identificador de competidor 89040.")
+        "Resolvido: os termos foram conferidos no site pelo autor. O uso é gratuito, e o site pede crédito com link quando "
+        "os dados são usados em produto ou serviço comercial. O trabalho é acadêmico, mas o crédito foi incluído nas fontes "
+        "da Tabela 4 e da Figura 11 e nas referências. A página do foguete informa só que é um kit Estes Payloader II de um "
+        "estágio, construído por Bernard, sem sobrenome; o nome foi citado na subseção 3.6 e na referência.")
     pend = 0
     for inicio, orig, r in COMENTARIOS:
         r = r.format(**resp)

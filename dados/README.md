@@ -2,7 +2,7 @@
 
 | Pasta / arquivo | O que é | Origem |
 |---|---|---|
-| `voos_altimeter_cloud/3041.csv`, `3056.csv`, `3057.csv` | Registros de voo reais do foguete *30 Payloader II*, altímetro BECs Nano (pressão, aceleração, giroscópio). **Dados de terceiros**: citar Altimeter Cloud | https://www.altimetercloud.com/pt/rockets/30_payloader_ii/ (acesso em 26 nov. 2026) |
+| `voos_altimeter_cloud/3041.csv`, `3056.csv`, `3057.csv` | Registros de voo reais do foguete *30 Payloader II*, altímetro BECs Nano (pressão, aceleração, giroscópio). **Dados de terceiros**: Data from [AltimeterCloud.com](https://www.altimetercloud.com); kit Estes Payloader II de um estágio, construído por Bernard. O site pede crédito com link quando os dados são usados em produto ou serviço comercial | https://www.altimetercloud.com/pt/rockets/30_payloader_ii/ (acesso em 26 nov. 2026) |
 | `supervisorio/telemetria.db` | Banco SQLite do supervisório (cópia de 26/11/2026): sessões de voo pelo rádio. As sessões 15 a 17 são simulação no PC (porta "SIL"); as 18 a 21 são HIL no protótipo (quadros com mag = 0x7FFF) | supervisório C#/WPF (`github.com/dbrll01/supervisorio-telemetria`) |
 | `../estacao_solo_robocore/ensaios/` | Ensaio de bancada do enlace (1 m, 3 × 200 pacotes), ensaio de alcance de carro (`alcance_20261126_145747*`) e o banco `ensaios_alcance.db` | `monitor.ps1`, `ensaio_alcance.py`, `relatorio_alcance.py` |
 | `../tcc/ensaio_devkit/sessao_13/` | Caminhada de 28,5 min (GNSS, recepção), posição em metros relativos | `tcc/analisar_sessao_devkit.py` |

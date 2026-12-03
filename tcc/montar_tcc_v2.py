@@ -302,6 +302,7 @@ sequencia(M_EQ, [
             "em duas etapas: *software-in-the-loop* (SIL), em que o algoritmo do firmware é executado em computador, e "
             "*hardware-in-the-loop* (HIL), em que o próprio protótipo processa medidas de voo injetadas no lugar dos sensores. "
             "Foram utilizados três registros de voo reais (identificadores 3041, 3056 e 3057) do foguete *30 Payloader II*, "
+            "um *kit* comercial Estes Payloader II de um estágio construído por Bernard, "
             "obtidos por um altímetro comercial BECs Nano e disponibilizados publicamente na plataforma *Altimeter Cloud* "
             "(Altimeter Cloud, [20--]). Os registros não são voos do sistema aqui proposto; eles fornecem perfis realistas de "
             "pressão, aceleração e velocidade angular, com apogeus de 139,7 m, 220,5 m e 246,3 m."),
@@ -412,7 +413,7 @@ fim = sequencia(_ant_anc, [
                       ["3056", "220,5", "220,2", "220,18", "0,11", "1,9", "57,0", "312"],
                       ["3057", "246,3", "245,9", "245,89", "0,18", "1,6", "67,7", "357"]], a,
                      [1.4, 2.2, 1.9, 1.9, 2.0, 2.2, 1.8, 2.6], alinhar_esq=()),
-    (M_FONTE_TAB, "Fonte: Elaborada pelo autor (2026), com registros de voo de Altimeter Cloud ([20--]). Tempos da etapa SIL, "
+    (M_FONTE_TAB, "Fonte: Elaborada pelo autor (2026), com dados de AltimeterCloud.com (Altimeter Cloud, [20--]). Tempos da etapa SIL, "
                   "contados a partir da ignição; na etapa HIL, as três fases ocorreram na mesma ordem, com a resolução de 1 s do "
                   "registro de estado do protótipo, e os quadros chegaram à estação a cerca de 3,9 por segundo."),
     (M_TXT, "Os apogeus das etapas SIL e HIL diferem em no máximo 0,15 m. O valor HIL é o máximo entre os quadros recebidos pela "
@@ -466,7 +467,7 @@ def ref_depois(prefixo, texto):
     return depois(M_REF, texto, fp(prefixo)._p)
 
 ref_depois("AGÊNCIA NACIONAL DE TELECOMUNICAÇÕES (Brasil). Ato", (
-    "ALTIMETER CLOUD. **30 Payloader II**: registros de voo 3041, 3056 e 3057, altímetro BECs Nano. [*S. l.*]: Altimeter "
+    "ALTIMETER CLOUD. **30 Payloader II**: registros de voo 3041, 3056 e 3057, altímetro BECs Nano, foguete construído por Bernard. [*S. l.*]: Altimeter "
     "Cloud, [20--]. Disponível em: https://www.altimetercloud.com/pt/rockets/30_payloader_ii/. Acesso em: 26 nov. 2026."))
 _refs = []
 _em_refs = False
@@ -535,7 +536,7 @@ sequencia(hA, [
                      "Fonte: Elaborada pelo autor (2026). Trechos sem pontos correspondem a pacotes perdidos."),
     lambda a: figura(a, [os.path.join(FIG, "hil", "voo_3057_descida.png")], 15.5,
                      "Figura 11 – Supervisório durante a reprodução HIL do voo 3057, na fase de descida",
-                     "Fonte: Elaborada pelo autor (2026)."),
+                     "Fonte: Elaborada pelo autor (2026), com dados de AltimeterCloud.com (Altimeter Cloud, [20--])."),
 ])
 hM = depois(M_H1, "APÊNDICE B – Matriz de verificação dos requisitos", fp("Figura 11 –")._p.getnext(), negrito=True)
 hM.paragraph_format.page_break_before = True
