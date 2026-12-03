@@ -37,7 +37,7 @@ COMENTARIOS = [
      "radicais."),
     ("É importante distinguir a camada física", "\"Trocam\" implica ida e volta, o que contradiz \"unidirecional\".",
      "Resolvido: trocado por \"o transmissor envia os pacotes diretamente ao receptor\"."),
-    ("O esquemático e o leiaute foram desenvolvidos",
+    ("O leiaute foi desenvolvido no KiCad",
      "Dizer se a USB-C carrega a bateria LiPo e descrever a proteção e a medição da tensão da bateria.",
      "Resolvido: a placa não carrega a bateria (carregador externo) nem mede sua tensão. USB-C e bateria são "
      "combinadas por diodos Schottky, que também protegem contra inversão da bateria. A medição por divisor resistivo "
@@ -75,8 +75,9 @@ COMENTARIOS = [
      "{erc}"),
     ("Mesmo no cenário mais exigente", "O texto diz que a revisão \"é discutida na seção 5\", mas a Conclusão só diz "
                                        "que os valores \"devem ser revistos\"",
-     "Resolvido: a frase remete às limitações da seção 5, que agora mostram que, mesmo com o dobro da corrente do "
-     "microcontrolador, a autonomia estimada no cenário mais exigente fica acima de cinco horas."),
+     "Resolvido: a Tabela 2 foi recalculada com o STM32F411CEU6 a 96 MHz, o microcontrolador do projeto e dos ensaios, e "
+     "com a queda no diodo da bateria; a autonomia no cenário mais exigente passou a 6,6 h. A seção 5 registra que são "
+     "estimativas sem medição e que, mesmo com o dobro da corrente do microcontrolador, ela ficaria acima de cinco horas."),
     ("A Tabela 3 apresenta os resultados", "Colocar esses dados (altura das antenas, visada e obstáculos).",
      "{antenas}"),
     ("Em bancada, a taxa de recepção foi de 99,7", "Explicar como o pacote corrompido foi identificado.",

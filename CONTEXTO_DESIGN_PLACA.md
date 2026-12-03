@@ -22,17 +22,13 @@ RoboCore IoT DevKit, ligado a um supervisório em C#/WPF.
 | Soldar à mão | U7 (NEO-M8N), U8 (RFM95W) e J5 (SWD) |
 
 ### Componentes principais (BOM)
-STM32F411CEU6 (veja o alerta abaixo), ICM-20948 com E/S de 1,8 V (XC6206 + BSS138 no I²C), BMP388 (0x76),
+STM32F411CEU6 (LCSC C60420), ICM-20948 com E/S de 1,8 V (XC6206 + BSS138 no I²C), BMP388 (0x76),
 TMP117 (0x48), W25Q64JV (flash, CS em PA8), RFM95W-915S2 (SX1276) com U.FL, NEO-M8N com U.FL e bias-tee
 (10 Ω + 27 nH a partir do VCC_RF; deixar R11 sem montar se a antena for passiva), TPS63020 (buck-boost de 3,3 V, L1 de
 1,5 µH), USB-C com USBLC6-2SC6 e CC de 5,1 kΩ, bateria LiPo 1S em JST-PH (o pino 1 é o **+**), cristal de 25 MHz,
 BOOT0, LED em PB12 (ativo em nível baixo).
 
-> **ALERTA — microcontrolador no BOM:** `fab/BOM_JLCPCB.csv` lista **U1 = STM32F401CEU6 (LCSC C161736)**. O
-> projeto adota o **STM32F411CEU6**, que é a concepção original, compatível pino a pino; o F401 era só alternativa
-> de disponibilidade. Corrigir o BOM (e o símbolo/valor no KiCad) antes de pedir a montagem. O firmware roda a
-> 96 MHz (HSE de 25 MHz → PLL M=25, N=192, P=2, Q=4; USB a 48 MHz; VOS escala 1, 3 WS) e **não serve para o F401**,
-> que vai só até 84 MHz.
+O firmware roda a 96 MHz (HSE de 25 MHz → PLL M=25, N=192, P=2, Q=4; USB a 48 MHz; VOS escala 1, 3 WS).
 
 ### Pinos da v2.0 (diferem do protótipo)
 | Sinal | v2.0 | Protótipo (Black Pill) |
@@ -45,7 +41,7 @@ BOOT0, LED em PB12 (ativo em nível baixo).
 | I²C1 SCL/SDA | PB6 / PB7 (pull-ups de 4,7 kΩ: R4 e R5) | igual |
 
 ## 3. O que já foi validado no protótipo (o mesmo MCU, sensores diferentes)
-Protótipo: WeAct Black Pill STM32F411CEU6, BMP280, NEO-6M, módulo SX1276 (XL1276). O ICM-20948 **não estava ligado**.
+Protótipo: WeAct Black Pill STM32F411CEU6, BMP280, NEO-6M, módulo SX1276 (XL1276). O módulo ICM-20948 está na placa, mas **não respondeu** na varredura I²C de 26/11.
 
 | Requisito do TCC (Quadro 2) | Situação | Evidência |
 |---|---|---|

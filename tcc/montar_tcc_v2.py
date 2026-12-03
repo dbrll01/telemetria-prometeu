@@ -196,7 +196,7 @@ for _pref, _txt in (("Este trabalho apresenta o projeto", RESUMO_PT), ("This wor
     _p.paragraph_format.line_spacing = 1.0
 
 # ---------------------------------------------------------------- Introdução
-trocar("b) desenvolver no KiCad", "b) desenvolver no KiCad o esquemático e o leiaute de uma PCB compacta de duas camadas, com componentes em uma única face;")
+trocar("b) desenvolver no KiCad", "b) desenvolver no KiCad o leiaute de uma PCB compacta de duas camadas, com componentes em uma única face;")
 trocar("d) definir o quadro de dados", "d) definir o quadro de dados e implementar o firmware de aquisição e transmissão em um protótipo de bancada;")
 e_ = trocar("e) estabelecer e aplicar", "e) estabelecer e aplicar um protocolo de ensaio do enlace LoRa;")
 depois(e_, "f) validar a lógica de detecção das fases de voo por simulação *software-in-the-loop* (SIL) e *hardware-in-the-loop* (HIL).", e_._p)
@@ -220,7 +220,7 @@ trocar("A pesquisa é aplicada", (
 q2 = d.tables[1]
 for r in q2.rows:
     if r.cells[0].text.startswith("RQ5"):
-        preencher(r.cells[1].paragraphs[0], "STM32F411CEU6, núcleo Cortex-M4 com unidade de ponto flutuante, até 100 MHz (STMicroelectronics, [20--])")
+        preencher(r.cells[1].paragraphs[0], "STM32F411CEU6, núcleo Cortex-M4 com unidade de ponto flutuante, até 100 MHz (STMicroelectronics, 2024)")
     if r.cells[0].text.startswith("RQ9"):
         preencher(r.cells[1].paragraphs[0], "PCB de duas camadas com 50 × 40 mm e componentes em uma única face")
 
@@ -231,7 +231,7 @@ trocar("A Figura 1 apresenta a arquitetura", (
     "A bateria alimenta o conversor *buck-boost*, que mantém a tensão de 3,3 V tanto com a bateria carregada quanto próxima "
     "da descarga."))
 trocar("O esquemático e o leiaute foram desenvolvidos", (
-    "O esquemático e o leiaute foram desenvolvidos no KiCad 7 (Figura 2). Uma primeira versão previa quatro camadas e "
+    "O leiaute foi desenvolvido no KiCad 7 (Figura 2), direto no editor de placas, sem esquemático. Uma primeira versão previa quatro camadas e "
     "35 × 45 mm; como otimização de engenharia, a versão final (v2.0) passou a ter duas camadas, com 50 × 40 mm, laminado "
     "FR-4 de 1,6 mm, cobre de 1 oz e todos os componentes em uma única face. A redução de camadas e a montagem em uma só face "
     "diminuem o custo de fabricação e permitem a montagem automatizada em uma única etapa, ao custo de uma área maior. As duas "
@@ -336,9 +336,16 @@ trocar("O principal produto do trabalho", (
     "conformidade do desenho com as regras configuradas; o funcionamento elétrico da placa depende da fabricação, montagem e "
     "ensaio, que não fazem parte desta etapa."))
 p_ = fp("Mesmo no cenário mais exigente")
-preencher(p_, p_.text + " As correntes do microcontrolador vêm da folha de dados do STM32F401CEU6, usada na estimativa "
-                        "inicial; a revisão para o STM32F411CEU6 adotado e seu efeito na autonomia são tratados nas "
-                        "limitações (seção 5).")
+preencher(p_, p_.text.replace("autonomia estimada de 7,0 h", "autonomia estimada de 6,6 h") +
+          " Esses valores ainda não foram medidos (seção 5).")
+# Tabela 2 recalculada com o STM32F411 a 96 MHz e a queda no diodo da bateria (mesmo método do memorial de cálculo)
+_t2 = next(t for t in d.tables if t.cell(0, 0).text.startswith("Cenário"))
+for _l, _v in zip(_t2.rows[1:] if isinstance(_t2.rows, list) else list(_t2.rows)[1:],
+                  (("94,4", "380", "6,6"), ("66,2", "266", "9,4"), ("77,8", "313", "8,0"))):
+    for _c, _x in zip(_l.cells[3:], _v):
+        _rr = _c.paragraphs[0].runs
+        _rr[0].text = _x
+        for _r in _rr[1:]: _r.text = ""
 
 trocar("A Tabela 3 apresenta os resultados", (
     "A Tabela 3 apresenta os resultados do ensaio (subseção 3.5), realizado em 26 de novembro de 2026: em bancada, em "
@@ -447,11 +454,9 @@ trocar("As análises de dimensionamento mostram", (
     "houve recepção até 583 m, e a obstrução do percurso pesou mais que a distância."))
 lim = trocar("Os resultados limitam-se ao projeto", (
     "Os resultados têm quatro limites. Primeiro, os ensaios usaram o protótipo de bancada (STM32F411CEU6, BMP280, NEO-6M e "
-    "módulo SX1276), e não a placa projetada, que emprega BMP388, TMP117, NEO-M8N e memória flash. Segundo, o microcontrolador "
-    "adotado é o STM32F411CEU6, previsto desde a concepção do projeto; versões preliminares indicavam o STM32F401CEU6, "
-    "compatível pino a pino, apenas como alternativa caso o primeiro não estivesse disponível, e as estimativas de consumo da "
-    "Tabela 2 ainda usam os valores do STM32F401 e devem ser revistas; mesmo com o dobro da corrente do microcontrolador, "
-    "a autonomia estimada no cenário mais exigente ficaria acima de cinco horas. Terceiro, o sistema não foi lançado: a lógica de voo "
+    "módulo SX1276), e não a placa projetada, que emprega BMP388, TMP117, NEO-M8N e memória flash. Segundo, o consumo "
+    "e a autonomia são estimativas com correntes típicas de folhas de dados, sem medição; mesmo com o dobro da corrente do "
+    "microcontrolador, a autonomia estimada no cenário mais exigente ficaria acima de cinco horas. Terceiro, o sistema não foi lançado: a lógica de voo "
     "foi verificada com registros reais de outro veículo, injetados no protótipo, o que não reproduz a vibração, a dinâmica "
     "nem as condições de rádio de um voo. Quarto, o enlace foi caracterizado junto ao solo, em área urbana e até 583 m, com a "
     "antena da estação dentro de uma residência, e não nas distâncias e altitudes de operação."))
@@ -491,9 +496,11 @@ ref_depois("KAPLAN", (
     "review and classification. **IFAC-PapersOnLine**, v. 51, n. 11, p. 1016-1022, 2018. DOI: 10.1016/j.ifacol.2018.08.474."))
 r1 = ref_depois("STMICROELECTRONICS. RM0368", (
     "STMICROELECTRONICS. **STM32F411xC, STM32F411xE**: Arm Cortex-M4 32b MCU+FPU, 125 DMIPS, 512KB Flash, 128KB RAM: "
-    "datasheet. DS10314. Geneva: STMicroelectronics, [20--]."))
+    "datasheet. DS10314 Rev. 8. Geneva: STMicroelectronics, 2024."))
 # o template pede só as referências citadas: os manuais RM0368 e RM0383 não são citados no texto
 _rm = fp("STMICROELECTRONICS. RM0368")
+_rm._p.getparent().remove(_rm._p)
+_rm = fp("STMICROELECTRONICS. STM32F401")        # o projeto e os ensaios usam só o STM32F411
 _rm._p.getparent().remove(_rm._p)
 
 # ---------------------------------------------------------------- Apêndices
@@ -543,7 +550,7 @@ hM.paragraph_format.page_break_before = True
 sequencia(hM, [
     (M_TXT, "O Quadro 4 relaciona cada requisito à forma como foi verificado, ao tipo de evidência e ao resultado (subseção 4.7)."),
     lambda a: tabela([["Requisito", "Como foi verificado", "Evidência", "Resultado", "Situação"],
-                      ["RQ1 – IMU (ICM-20948)", "Sensor não montado no protótipo", "HIL", "Só com dados injetados", "Parcial"],
+                      ["RQ1 – IMU (ICM-20948)", "Módulo sem resposta no I²C na varredura de 26/11/2026", "HIL", "Só com dados injetados", "Parcial"],
                       ["RQ2 – Altitude barométrica", "Protótipo em repouso (BMP280)", "Bancada", "Desvio-padrão de 0,31 m", "Verificado"],
                       ["RQ2, RQ5 – Detecção de decolagem, apogeu e pouso", "Três registros de voo reais", "SIL e HIL", "Três fases nos três voos (Tabela 4)", "Verificado"],
                       ["RQ3 – Temperatura (TMP117)", "Sensor ausente no protótipo", "—", "—", "Pendente"],
@@ -555,7 +562,7 @@ sequencia(hM, [
                       ["RQ7 – Alcance do enlace", "Automóvel em área urbana, paradas de 257 a 563 m", "Campo", "Recepção até 583 m; TR de 73,2 % a 99,5 % nas paradas", "Verificado"],
                       ["RQ7 – Mensagens de evento à estação", "Reprodução HIL do voo 3041", "HIL", "9 mensagens, sem CRC inválido", "Verificado"],
                       ["RQ7 – Cadeia até o supervisório", "Protótipo na bateria, estação em residência", "Campo", "6.670 quadros sem erro de CRC", "Verificado"],
-                      ["RQ8 – Bateria LiPo e autonomia", "Folhas de dados (Tabela 2); protótipo em bateria externa", "Cálculo", "7,0 h estimadas, sem medição", "Parcial"],
+                      ["RQ8 – Bateria LiPo e autonomia", "Folhas de dados (Tabela 2); protótipo em bateria externa", "Cálculo", "6,6 h estimadas, sem medição", "Parcial"],
                       ["RQ9 – Dimensões da placa", "Leiaute e DRC no KiCad", "Projeto", "50 × 40 mm, sem erros de DRC", "Verificado em projeto"]], a,
                      [3.6, 3.8, 1.8, 4.2, 2.1], alinhar_esq=(0, 1, 3)),
     (M_CAP_QUADRO, "Quadro 4 – Matriz de verificação dos requisitos"),
@@ -607,6 +614,11 @@ def substituir(velho, novo, obrigatorio=True):
 
 
 # capa: membros da banca (o primeiro foi escrito pelo orientador no arquivo comentado)
+substituir("cerca de 51,1 mA", "cerca de 47,5 mA")
+substituir("microcontrolador a 84 MHz", "microcontrolador a 96 MHz")
+substituir("STM32F401CEU6, 23,4 mA (STMicroelectronics, 2015)",
+           "STM32F411CEU6, 19,7 mA a 96 MHz, interpolados entre 84 e 100 MHz (STMicroelectronics, 2024)")
+substituir("eficiência de 90 % para o conversor", "queda de 0,35 V no diodo da bateria, eficiência de 90 % para o conversor")
 substituir("NOME DO MEMBRO 1", "RONALDO MENDES EVARISTO")
 substituir("NOME DO MEMBRO 2", "GUSTAVO BILOBRAN NEVES")
 for _nome in ("RONALDO MENDES EVARISTO", "GUSTAVO BILOBRAN NEVES"):   # tira o amarelo de "a preencher"

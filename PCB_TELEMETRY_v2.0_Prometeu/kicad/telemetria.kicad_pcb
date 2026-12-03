@@ -2561,7 +2561,7 @@
         (effects (font (size 0.8 0.8) (thickness 0.12)))
       (tstamp b24f4cb5-29a8-4d3b-8b0d-8281a5b2c92d)
     )
-    (fp_text value "STM32F401CEU6" (at 0 4.83) (layer "F.Fab") hide
+    (fp_text value "STM32F411CEU6" (at 0 4.83) (layer "F.Fab") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 265b1633-7216-479b-a21a-e24498e7ad23)
     )

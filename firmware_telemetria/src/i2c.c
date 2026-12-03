@@ -1,7 +1,7 @@
 /*
  * i2c.c — I2C1 mestre (STM32F4, periférico I2C v1), 400 kHz.
  * Sequências de leitura N=1, N=2 e N>2 conforme o manual de referência
- * (RM0368, §18.3.3). Toda espera tem timeout; em erro o barramento é
+ * (RM0383, capítulo do I²C). Toda espera tem timeout; em erro o barramento é
  * recuperado (9 pulsos de SCL + STOP) e o periférico reiniciado.
  */
 #include "i2c.h"

@@ -58,7 +58,7 @@ A(H2("Requisitos"))
 A(T("Requisitos", ["Item", "Descrição"], [
     ["Sistema", "Windows de 64 bits"], ["Plataforma", ".NET 8 SDK"],
     ["Compilador C (opcional)", "Gera a `telemetry.dll`. Sem ela, o programa usa a versão em C#, com o mesmo resultado"],
-    ["Código", "Repositório `supervisorio-telemetria`, ramo `feature/aba-voo-foguete`"]], [28, 72]))
+    ["Código", "Repositório `supervisorio-telemetria`, ramo `main`"]], [28, 72]))
 A(COD("winget install Microsoft.DotNet.SDK.8\nwinget install BrechtSanders.WinLibs.POSIX.UCRT"))
 A(H2("Compilar e abrir"))
 A(P("Na pasta do projeto `supervisorio-telemetria`:"))
@@ -214,7 +214,7 @@ A(T("Sintomas e ações", ["Sintoma", "O que fazer"], [
     ["AGUARDANDO, pela USB", "Confira se escolheu a porta do protótipo e a origem **Foguete — USB/serial (57 B)**"],
     ["AGUARDANDO, por rádio", "Envie `devkit` ao protótipo de novo. Se continuar, confira o módulo do DevKit (seção 9.2)"],
     ["Cerca de 1 quadro por segundo, por rádio", "O protótipo está no modo `alcance`. Envie `devkit`"],
-    ["IMU e MAG em cinza", "Esperado no protótipo atual: até 26/11/2026 o ICM-20948 não estava ligado. Se estiver, confira a ligação; o comando "
+    ["IMU e MAG em cinza", "Esperado no protótipo atual: o ICM-20948 não respondeu na varredura I²C de 26/11/2026. Confira a soldagem e a ligação; o comando "
                            "`scan` no `ver_dados.ps1` lista os sensores"],
     ["GNSS em cinza", "Leve a antena para céu aberto e espere alguns minutos"],
     ["Altitude errada com o foguete parado", "Reinicie o protótipo parado, no ponto de lançamento"],
@@ -236,7 +236,7 @@ A(H1("Lista de conferência para ensaio"))
 A(H2("Antes"))
 A(L("Antena do rádio conectada no protótipo e no DevKit", "Bateria carregada e notebook com carga", "Protótipo ligado parado, no ponto de lançamento",
     "Modo `devkit` enviado (se for por rádio)", "Origem, porta e descrição da sessão conferidas",
-    "AO VIVO, com a taxa esperada: 25 Hz na USB ou cerca de 4 Hz no rádio", "BARO e GNSS em verde; IMU e MAG também, se o ICM-20948 estiver ligado",
+    "AO VIVO, com a taxa esperada: 25 Hz na USB ou cerca de 4 Hz no rádio", "BARO e GNSS em verde; IMU e MAG também, se o ICM-20948 estiver respondendo",
     "Altitude perto de 0 m e fase SOLO; |a| perto de 1 g, se houver IMU", "**Zerar máx.** clicado", c="chk"))
 A(H2("Depois"))
 A(L("**■ Parar** clicado e número de quadros gravados anotado", "CSV exportado e conferido", "Cópia do `telemetria.db` feita com o programa fechado", c="chk"))

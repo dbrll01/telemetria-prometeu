@@ -62,7 +62,7 @@ Parâmetros de rádio, quadro de 57 bytes e watchdog **não** foram alterados.
 | SX1276 | RegVersion 0x12; tempo no ar 108 ms; 9,2586 pacotes/s; 0 reinicializações em ~47 min (>26 mil quadros) |
 | BMP280 | 932,76 hPa, 25,6 °C; desvio-padrão da altitude 0,31 m; deriva de ~4 m em 45 min por variação da pressão atmosférica |
 | NEO-6M | GGA a 5 Hz (configuração UBX aceita); sem fix em ambiente interno |
-| ICM-20948 | não ligado ao protótipo |
+| ICM-20948 | sem resposta na varredura I²C (0x68/0x69) |
 | I²C | 0 erros de barramento após a correção |
 
 Dados: `estacao_solo_robocore/ensaios/log_prototipo_bancada.txt`.

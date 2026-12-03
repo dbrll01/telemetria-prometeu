@@ -41,7 +41,6 @@ A v2.0 foi desenhada direto no editor de leiaute: `telemetria.kicad_pro` tem `"s
 - Pull-up de 10 kΩ em FLASH_CS (PA8) e LORA_NSS (PA4), para manter a memória e o rádio desselecionados enquanto o
   microcontrolador está em reset.
 - Divisor resistivo da bateria numa entrada analógica, para medir a tensão da LiPo.
-- Corrigir no BOM o U1 para STM32F411CEU6 (hoje está STM32F401CEU6).
 - Considerar PS/SYNC em nível alto (PWM fixo) se a ondulação do modo de economia atrapalhar o rádio ou o GNSS.
 
 ## Pads sem rede

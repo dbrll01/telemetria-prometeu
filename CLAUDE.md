@@ -47,8 +47,6 @@ telemetria-prometeu/
 **O firmware atual é para o PROTÓTIPO** (BMP280, NEO-6M, LED PC13, LoRa em PB0/PB1).
 Para a placa v2.0, mudar os pinos e incluir drivers de BMP388, TMP117 e W25Q64 (ver "Próximos passos").
 
-⚠️ Se o chip da Black Pill for **STM32F401**, NÃO gravar este binário: ele configura 96 MHz e o F401 vai só até 84 MHz.
-Nesse caso: PLLN=336, PLLP=4, PLLQ=7, 2 WS de flash, sem VOS escala 1, RAM de 96K, `-DSTM32F401xE` e N_IRQ=85.
 
 ## Firmware: o essencial
 
