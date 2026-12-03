@@ -92,7 +92,7 @@ def respostas(texto_doc):
     tem = lambda s: s in texto_doc
     return {
         "membro2": PENDENTE + " Nome do segundo membro da banca." if tem("NOME DO MEMBRO 2")
-        else "Resolvido: segundo membro da banca incluído (Gustavo Bilobran Neves).",
+        else "Resolvido: membros da banca atualizados na capa (Ronaldo Mendes Evaristo e Gustavo Bilobran Neves).",
         "repositorio": "Resolvido: o repositório com os arquivos do KiCad, o firmware e os dados dos ensaios é citado na "
                        "metodologia (Brasileiro, 2026) e nas referências; o repositório é público, com as coordenadas "
                        "GPS dos ensaios deslocadas para um referencial fictício que preserva as distâncias." + (

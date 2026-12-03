@@ -1,5 +1,5 @@
 /* GERADO por simulacao/gerar_voos_sim.py — não editar à mão.
- * Voos reais (altímetro BECs Nano) reamostrados a 25 Hz para a simulação HIL. */
+ * Voos reais (altímetro BECs Nano) reamostrados a 25 Hz para a simulação HIL. Data from AltimeterCloud.com (https://www.altimetercloud.com). */
 #include "sim.h"
 
 static const sim_amostra_t s_voo_3041[1671] = {

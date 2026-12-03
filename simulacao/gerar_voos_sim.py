@@ -80,7 +80,7 @@ def main():
 
     with open(SAIDA, "w", encoding="utf-8", newline="\n") as out:
         out.write("/* GERADO por simulacao/gerar_voos_sim.py — não editar à mão.\n"
-                  " * Voos reais (altímetro BECs Nano) reamostrados a 25 Hz para a simulação HIL. */\n"
+                  " * Voos reais (altímetro BECs Nano) reamostrados a 25 Hz para a simulação HIL. Data from AltimeterCloud.com (https://www.altimetercloud.com). */\n"
                   "#include \"sim.h\"\n\n")
         for nome, s, _ in voos_lista:
             out.write(f"static const sim_amostra_t s_voo_{nome}[{len(s)}] = {{\n")
